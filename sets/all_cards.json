@@ -18987,6 +18987,1947 @@
     "searchString": "pemaloe hbp09-111 during your opponent's turn, when the holomem this fan is attached to is downed, you may reattach 1 cheer from this holomem to your other holomem.\n\nyou may only attach this fan to your <kaela kovalskia>, and you may attach any number of this fan per holomem."
   },
   {
+    "cardNumber": "hBP10-001",
+    "name": "Shishiro Botan",
+    "rarity": "OSR",
+    "lives": 5,
+    "color": "White",
+    "oshiStageSkill": "ゲージ溜め : When your third Arts in 1 turn is used by <Shishiro Botan>, draw 1 card. When your fourth Arts in 1 turn is used by <Shishiro Botan>, that Arts gets +30.",
+    "oshiSkill": {
+      "name": "ダウンボーナス",
+      "power": 3,
+      "description": "[1/Turn] Usable when your fourth Arts in 1 turn is used by <Shishiro Botan> and downs your opponent's holomem: If your life is 2 or more, draw 3 cards. If your life is 1, your opponent gets life-1."
+    },
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-001 ゲージ溜め : when your third arts in 1 turn is used by <shishiro botan>, draw 1 card. when your fourth arts in 1 turn is used by <shishiro botan>, that arts gets +30. ダウンボーナス [1/turn] usable when your fourth arts in 1 turn is used by <shishiro botan> and downs your opponent's holomem: if your life is 2 or more, draw 3 cards. if your life is 1, your opponent gets life-1."
+  },
+  {
+    "cardNumber": "hBP10-002",
+    "name": "Ayunda Risu",
+    "rarity": "OSR",
+    "lives": 5,
+    "color": "Green",
+    "oshiStageSkill": "クールなアユンダ : [1/Turn] After your cheer phase, if your center holomem is <Ayunda Risu>, begin another cheer phase.",
+    "oshiSkill": {
+      "name": "天真爛漫なリス",
+      "power": 5,
+      "description": "[1/Turn] Send all [green, blue, and yellow] cheers from your archive to your center holomem. If you have 10 or more cheers on your stage, during this turn, all of your <Ayunda Risu> get Arts+50."
+    },
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-002 クールなアユンダ : [1/turn] after your cheer phase, if your center holomem is <ayunda risu>, begin another cheer phase. 天真爛漫なリス [1/turn] send all [green, blue, and yellow] cheers from your archive to your center holomem. if you have 10 or more cheers on your stage, during this turn, all of your <ayunda risu> get arts+50."
+  },
+  {
+    "cardNumber": "hBP10-003",
+    "name": "Aki Rosenthal",
+    "rarity": "OSR",
+    "lives": 5,
+    "color": "Red",
+    "oshiSkill": {
+      "name": "最強テイマー",
+      "power": 2,
+      "description": "[1/Turn] Reveal 2 tools with #Dinosaur with different card names from your deck, and add them to your hand. Shuffle your deck."
+    },
+    "spOshiSkill": {
+      "name": "原始の洗礼",
+      "power": 3,
+      "description": "[1/Game] If your center is a 2nd holomem <Aki Rosenthal>, deal 100 special damage to both players' [center holomem and collab holomem] which do not have a tool with #Dinosaur attached. However, a player's life does not reduce even if downed."
+    },
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-003 最強テイマー [1/turn] reveal 2 tools with #dinosaur with different card names from your deck, and add them to your hand. shuffle your deck. 原始の洗礼 [1/game] if your center is a 2nd holomem <aki rosenthal>, deal 100 special damage to both players' [center holomem and collab holomem] which do not have a tool with #dinosaur attached. however, a player's life does not reduce even if downed."
+  },
+  {
+    "cardNumber": "hBP10-004",
+    "name": "Juufuutei Raden",
+    "rarity": "OSR",
+    "lives": 5,
+    "color": "Blue",
+    "oshiStageSkill": "知識あふれる文化人 : At the start of the game, put the top 10 cards of your deck to holo Power (place the cards 1 at a time).",
+    "oshiSkill": {
+      "name": "今日はこれだけ覚えて帰ってください",
+      "power": 3,
+      "description": "[1/Turn] If you have a collab holomem with #ReGLOSS, add 1 card archived from holo Power for this ability to your hand."
+    },
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-004 知識あふれる文化人 : at the start of the game, put the top 10 cards of your deck to holo power (place the cards 1 at a time). 今日はこれだけ覚えて帰ってください [1/turn] if you have a collab holomem with #regloss, add 1 card archived from holo power for this ability to your hand."
+  },
+  {
+    "cardNumber": "hBP10-005",
+    "name": "Ichijou Ririka",
+    "rarity": "OSR",
+    "lives": 10,
+    "color": "Purple",
+    "oshiStageSkill": "社長の一手 : At the end of your turn, put the top card of your Life on the bottom of your cheer deck. If your Life is 3 or less, and your collab is <Ichijou Ririka>, do not do this.",
+    "oshiSkill": {
+      "name": "莉々華のスペシャリテ",
+      "power": 2,
+      "description": "[1/Turn] Draw 3 cards. If you have not used <Struggle Meal> this turn, archive 2 cards from your hand."
+    },
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-005 社長の一手 : at the end of your turn, put the top card of your life on the bottom of your cheer deck. if your life is 3 or less, and your collab is <ichijou ririka>, do not do this. 莉々華のスペシャリテ [1/turn] draw 3 cards. if you have not used <struggle meal> this turn, archive 2 cards from your hand."
+  },
+  {
+    "cardNumber": "hBP10-006",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "OSR",
+    "lives": 5,
+    "color": "Yellow",
+    "oshiSkill": {
+      "name": "運び屋のお仕事",
+      "power": 2,
+      "description": "[1/Turn] Send the top 2 cards of your opponent's cheer deck to 1 of their holomem. Draw 1 card for each cheer sent this way."
+    },
+    "spOshiSkill": {
+      "name": "お届けの報酬",
+      "power": 2,
+      "description": "[1/Game] Choose 1 holomem on your opponent's stage. Deal 30 special damage to the chosen holomem for each cheer attached to it."
+    },
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-006 運び屋のお仕事 [1/turn] send the top 2 cards of your opponent's cheer deck to 1 of their holomem. draw 1 card for each cheer sent this way. お届けの報酬 [1/game] choose 1 holomem on your opponent's stage. deal 30 special damage to the chosen holomem for each cheer attached to it."
+  },
+  {
+    "cardNumber": "hBP10-007",
+    "name": "Shishiro Botan",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "White",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "skills": [
+      {
+        "name": "もう一発！",
+        "cost": "1 White",
+        "dmg": 10,
+        "description": "[Center Position Only] [1/Turn] After using this Arts, you may use this Arts once more."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-007 #jp #gen 5 #kemomimi #shooter もう一発！ [center position only] [1/turn] after using this arts, you may use this arts once more."
+  },
+  {
+    "cardNumber": "hBP10-008",
+    "name": "Shishiro Botan",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "White",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "collabEffect": "ｽﾃﾝﾊﾞｰｲ : If you went second and it is your first turn, reveal 1 1st holomem <Shishiro Botan> and 1 <Shishiro Botan's Arcade Controller> from your deck, and add them to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "さすしし",
+        "cost": "1 any color",
+        "dmg": 10,
+        "description": "You may reattach 1 cheer from this holomem to your other holomem."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-008 #jp #gen 5 #kemomimi #shooter ｽﾃﾝﾊﾞｰｲ : if you went second and it is your first turn, reveal 1 1st holomem <shishiro botan> and 1 <shishiro botan's arcade controller> from your deck, and add them to your hand. shuffle your deck. さすしし you may reattach 1 cheer from this holomem to your other holomem."
+  },
+  {
+    "cardNumber": "hBP10-009",
+    "name": "Shishiro Botan",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "White",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "bloomEffect": "スキあり！ : [Center Position Only] Deal 30 special damage to your opponent's center holomem.",
+    "skills": [
+      {
+        "name": "ガードクラッシュ！",
+        "cost": "1 White",
+        "dmg": "40+",
+        "description": "If this is the third Arts you have used this turn, this Arts gets +30."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-009 #jp #gen 5 #kemomimi #shooter スキあり！ : [center position only] deal 30 special damage to your opponent's center holomem. ガードクラッシュ！ if this is the third arts you have used this turn, this arts gets +30."
+  },
+  {
+    "cardNumber": "hBP10-010",
+    "name": "Shishiro Botan",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 180,
+    "color": "White",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "giftEffect": "ガードもなんとかする獅白ぼたん : [Center Position Only] When this holomem takes Arts damage, if it is 30~50 damage, that damage is not taken.",
+    "skills": [
+      {
+        "name": "スタンコンボ！",
+        "cost": "2 White",
+        "dmg": 20,
+        "description": "When this Arts deals damage, if your holomem was downed during your opponent's previous turn, rest the target holomem and move it to the back position. That holomem does not become active during your opponent's next reset phase."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-010 #jp #gen 5 #kemomimi #shooter ガードもなんとかする獅白ぼたん : [center position only] when this holomem takes arts damage, if it is 30~50 damage, that damage is not taken. スタンコンボ！ when this arts deals damage, if your holomem was downed during your opponent's previous turn, rest the target holomem and move it to the back position. that holomem does not become active during your opponent's next reset phase."
+  },
+  {
+    "cardNumber": "hBP10-011",
+    "name": "Shishiro Botan",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "White",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "collabEffect": "争え… : Search 1 <Shishiro Botan's Arcade Controller> from your deck, and attach it to your <Shishiro Botan>. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "連打！",
+        "cost": "1 White",
+        "dmg": 10,
+        "description": "[1/Turn] After using this Arts, you may use this Arts once more."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-011 #jp #gen 5 #kemomimi #shooter 争え… : search 1 <shishiro botan's arcade controller> from your deck, and attach it to your <shishiro botan>. shuffle your deck. 連打！ [1/turn] after using this arts, you may use this arts once more."
+  },
+  {
+    "cardNumber": "hBP10-012",
+    "name": "Shishiro Botan",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "White",
+    "colorAdvantage": "Purple",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "collabEffect": "ねぽらぼの絆 : Reveal 1 2nd holomem with #Gen 5 from your deck, and add it to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "ラッシュ！",
+        "cost": "1 White",
+        "dmg": "20, +50 vs purple",
+        "description": "[1/Turn] After using this Arts, you may use this Arts once more."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-012 #jp #gen 5 #kemomimi #shooter ねぽらぼの絆 : reveal 1 2nd holomem with #gen 5 from your deck, and add it to your hand. shuffle your deck. ラッシュ！ [1/turn] after using this arts, you may use this arts once more."
+  },
+  {
+    "cardNumber": "hBP10-013",
+    "name": "Shishiro Botan",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "White",
+    "colorAdvantage": "Red",
+    "tag": "#JP #Gen 5 #Kemomimi #Shooter",
+    "skills": [
+      {
+        "name": "どんどん行こうか",
+        "cost": "1 White",
+        "dmg": "20, +50 vs red",
+        "description": "After using this Arts, this holomem may use Arts once more using a differently named Arts."
+      },
+      {
+        "name": "ずっと、ぼターン！",
+        "cost": "1 White, 1 any color",
+        "dmg": "100+, +50 vs red",
+        "description": "If this is the third Arts you have used this turn, this Arts gets +50. If this is the fourth Arts you have used this turn, this Arts gets +70 instead, and put the top card of your deck as holo Power."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "shishiro botan hbp10-013 #jp #gen 5 #kemomimi #shooter どんどん行こうか after using this arts, this holomem may use arts once more using a differently named arts. ずっと、ぼターン！ if this is the third arts you have used this turn, this arts gets +50. if this is the fourth arts you have used this turn, this arts gets +70 instead, and put the top card of your deck as holo power."
+  },
+  {
+    "cardNumber": "hBP10-014",
+    "name": "Oozora Subaru",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "White",
+    "colorAdvantage": "Red",
+    "tag": "#JP #Gen 2 #Bird",
+    "collabEffect": "国際部からの応援 : If your stage has a <Hakos Baelz>, this holomem's Arts requires -1 colorless.",
+    "skills": [
+      {
+        "name": "スバルの底力なめんじゃねえ！",
+        "cost": "1 White, 2 any color",
+        "dmg": "70+, +50 vs red",
+        "description": "If your stage has 4 or more <Oozora Subaru>, this Arts gets +70."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "oozora subaru hbp10-014 #jp #gen 2 #bird 国際部からの応援 : if your stage has a <hakos baelz>, this holomem's arts requires -1 colorless. スバルの底力なめんじゃねえ！ if your stage has 4 or more <oozora subaru>, this arts gets +70."
+  },
+  {
+    "cardNumber": "hBP10-015",
+    "name": "Usada Pekora",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "White",
+    "tag": "#JP #Gen 3 #Kemomimi",
+    "collabEffect": "あんたたち、いくわよ！ぺこ！ : Reveal 1 <Wild Rabbit Alliance> from your deck, and add it to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "ぺこらいぶの時間",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "usada pekora hbp10-015 #jp #gen 3 #kemomimi あんたたち、いくわよ！ぺこ！ : reveal 1 <wild rabbit alliance> from your deck, and add it to your hand. shuffle your deck. ぺこらいぶの時間 "
+  },
+  {
+    "cardNumber": "hBP10-016",
+    "name": "Usada Pekora",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 240,
+    "buzz": true,
+    "color": "White",
+    "tag": "#JP #Gen 3 #Kemomimi",
+    "giftEffect": "こーうん！ : [Center Position Only] All of your <Usada Pekora> other than this holomem take -20 Arts damage.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "あわよくばもっていく",
+        "cost": "1 White, 1 any color",
+        "dmg": 50,
+        "description": "Look at the top 4 cards of your deck. Reveal 1 <Usada Pekora> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "usada pekora hbp10-016 #jp #gen 3 #kemomimi こーうん！ : [center position only] all of your <usada pekora> other than this holomem take -20 arts damage. if this holomem is downed, you get life-2 あわよくばもっていく look at the top 4 cards of your deck. reveal 1 <usada pekora> from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order."
+  },
+  {
+    "cardNumber": "hBP10-017",
+    "name": "Usada Pekora",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "White",
+    "colorAdvantage": "Purple",
+    "tag": "#JP #Gen 3 #Kemomimi",
+    "collabEffect": "汚くてもなんでも勝つ！ : During this turn, change [holo Power: -3] to [holo Power: -1] for your SP Oshi Skill \"Lucky Rabbit\".",
+    "skills": [
+      {
+        "name": "ぺこちゃん、壊れちゃうよ～",
+        "cost": "1 White, 2 any color",
+        "dmg": "160, +50 vs purple",
+        "description": "Roll a die 3 times. If the total number rolled is 15 or more, draw cards until your hand has 7 cards."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "usada pekora hbp10-017 #jp #gen 3 #kemomimi 汚くてもなんでも勝つ！ : during this turn, change [holo power: -3] to [holo power: -1] for your sp oshi skill \"lucky rabbit\". ぺこちゃん、壊れちゃうよ～ roll a die 3 times. if the total number rolled is 15 or more, draw cards until your hand has 7 cards."
+  },
+  {
+    "cardNumber": "hBP10-018",
+    "name": "IRyS",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "White",
+    "colorAdvantage": "Purple",
+    "tag": "#EN #Promise #Singing",
+    "collabEffect": "響き渡る凱歌 : If your Oshi holomem is <IRyS>, put the top 2 cards of your deck to holo Power. Look at your holo Power. Put 2 of them into your hand. Shuffle your holo Power.",
+    "skills": [
+      {
+        "name": "天使の加護、悪魔の気まぐれ",
+        "cost": "1 any color",
+        "dmg": "60, +50 vs purple",
+        "description": "You may choose 2 [mascot or fan] cards in your archive, and attach them divided as you choose to your <IRyS>."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "irys hbp10-018 #en #promise #singing 響き渡る凱歌 : if your oshi holomem is <irys>, put the top 2 cards of your deck to holo power. look at your holo power. put 2 of them into your hand. shuffle your holo power. 天使の加護、悪魔の気まぐれ you may choose 2 [mascot or fan] cards in your archive, and attach them divided as you choose to your <irys>."
+  },
+  {
+    "cardNumber": "hBP10-019",
+    "name": "Todoroki Hajime",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "White",
+    "colorAdvantage": "Red",
+    "tag": "#DEV_IS #ReGLOSS #Baby",
+    "giftEffect": "走れ、青春の稲妻！ : During your turn, your center holomem requires -2 colorless for its baton pass.",
+    "skills": [
+      {
+        "name": "あふれる青春パワー",
+        "cost": "2 White, 1 any color",
+        "dmg": "130, +50 vs red",
+        "description": "If your opponent's holomem is downed by this Arts, and the dealt damage was 300 or more, put the top 4 cards of your deck as holo Power."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "todoroki hajime hbp10-019 #dev_is #regloss #baby 走れ、青春の稲妻！ : during your turn, your center holomem requires -2 colorless for its baton pass. あふれる青春パワー if your opponent's holomem is downed by this arts, and the dealt damage was 300 or more, put the top 4 cards of your deck as holo power."
+  },
+  {
+    "cardNumber": "hBP10-020",
+    "name": "Ayunda Risu",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Green",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "collabEffect": "幅広い声質 : If your stage has green, blue, and yellow cheers, search 1 Debut holomem <Ayunda Risu> from your deck, and place it on your stage. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "リスの歌、聴いてね！",
+        "cost": "1 any color",
+        "dmg": 20,
+        "description": "If a green cheer is attached to this holomem, draw 1 card."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-020 #id #id gen 1 #kemomimi #singing 幅広い声質 : if your stage has green, blue, and yellow cheers, search 1 debut holomem <ayunda risu> from your deck, and place it on your stage. shuffle your deck. リスの歌、聴いてね！ if a green cheer is attached to this holomem, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-021",
+    "name": "Ayunda Risu",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Green",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "collabEffect": "かわいいもの大好き！ : If you went second and it is your first turn, look at the top 2 cards of your cheer deck. Send 1 cheer from among them to your holomem. Archive the remaining cheer.",
+    "skills": [
+      {
+        "name": "森に持って帰る！",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-021 #id #id gen 1 #kemomimi #singing かわいいもの大好き！ : if you went second and it is your first turn, look at the top 2 cards of your cheer deck. send 1 cheer from among them to your holomem. archive the remaining cheer. 森に持って帰る！ "
+  },
+  {
+    "cardNumber": "hBP10-022",
+    "name": "Ayunda Risu",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "Green",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "collabEffect": "ホロIDのやんちゃ娘 : Choose 1 holomem on your stage. If your stage has green, blue, and yellow cheers, restore 30 HP to the chosen holomem.",
+    "skills": [
+      {
+        "name": "ちょっといたずらが好きなだけ",
+        "cost": "1 Green, 1 any color",
+        "dmg": "40+",
+        "description": "If a blue cheer is attached to this holomem, this Arts gets +20. If a yellow cheer is attached to this holomem, draw 1 card."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-022 #id #id gen 1 #kemomimi #singing ホロidのやんちゃ娘 : choose 1 holomem on your stage. if your stage has green, blue, and yellow cheers, restore 30 hp to the chosen holomem. ちょっといたずらが好きなだけ if a blue cheer is attached to this holomem, this arts gets +20. if a yellow cheer is attached to this holomem, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-023",
+    "name": "Ayunda Risu",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 250,
+    "buzz": true,
+    "color": "Green",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "United AREA 15",
+        "cost": "1 Green, 2 any color",
+        "dmg": "60+",
+        "description": "Send the top card of your cheer deck to your Buzz holomem with #ID Gen 1. If this holomem has green, blue, and yellow cheers attached, and a total of 10 or more cheers attached, this Arts gets +200."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-023 #id #id gen 1 #kemomimi #singing if this holomem is downed, you get life-2 united area 15 send the top card of your cheer deck to your buzz holomem with #id gen 1. if this holomem has green, blue, and yellow cheers attached, and a total of 10 or more cheers attached, this arts gets +200."
+  },
+  {
+    "cardNumber": "hBP10-024",
+    "name": "Ayunda Risu",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 150,
+    "color": "Green",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "bloomEffect": "可憐な旅人 : You may archive 1 cheer from this holomem: Look at the top 4 cards of your deck. Reveal 1 <Ayunda Risu> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.",
+    "skills": [
+      {
+        "name": "魔法の森まで一緒にどう？",
+        "cost": "1 Green, 1 any color",
+        "dmg": 50
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-024 #id #id gen 1 #kemomimi #singing 可憐な旅人 : you may archive 1 cheer from this holomem: look at the top 4 cards of your deck. reveal 1 <ayunda risu> from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order. 魔法の森まで一緒にどう？ "
+  },
+  {
+    "cardNumber": "hBP10-025",
+    "name": "Ayunda Risu",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Green",
+    "colorAdvantage": "Yellow",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "bloomEffect": "見て見て、雪だるま！ : You may choose 1~3 cheers from your stage, and reattach them to your holomem as you choose.",
+    "skills": [
+      {
+        "name": "冬の奇跡",
+        "cost": "1 Green, 2 any color",
+        "dmg": "140, +50 vs yellow",
+        "description": "If this holomem has green, blue, and yellow cheers attached, draw 2 cards."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-025 #id #id gen 1 #kemomimi #singing 見て見て、雪だるま！ : you may choose 1~3 cheers from your stage, and reattach them to your holomem as you choose. 冬の奇跡 if this holomem has green, blue, and yellow cheers attached, draw 2 cards."
+  },
+  {
+    "cardNumber": "hBP10-026",
+    "name": "Ayunda Risu",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Green",
+    "colorAdvantage": "Blue",
+    "tag": "#ID #ID Gen 1 #Kemomimi #Singing",
+    "giftEffect": "The Rise of the NUT Warrior : If your cheer deck has no cards, the damage from this holomem's Arts cannot be reduced.",
+    "skills": [
+      {
+        "name": "エールの導き",
+        "cost": "2 Green, 2 Blue, 2 Yellow",
+        "dmg": "240, +50 vs blue",
+        "description": "[Center Position Only] Archive all of this holomem's cheers. Draw 2 cards, and put the top 2 cards of your deck as holo Power. Send 2 cheers from your archive to 1 of your holomem with #ID Gen 1."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ayunda risu hbp10-026 #id #id gen 1 #kemomimi #singing the rise of the nut warrior : if your cheer deck has no cards, the damage from this holomem's arts cannot be reduced. エールの導き [center position only] archive all of this holomem's cheers. draw 2 cards, and put the top 2 cards of your deck as holo power. send 2 cheers from your archive to 1 of your holomem with #id gen 1."
+  },
+  {
+    "cardNumber": "hBP10-027",
+    "name": "Shirogane Noel",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "Green",
+    "colorAdvantage": "Yellow",
+    "tag": "#JP #Gen 3 #Alcohol",
+    "bloomEffect": "団長と過ごす甘いひととき : You may archive 1~2 of your holo Power: Reveal 1 <Beef Bowl> from your deck for each card archived this way, and add them to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "みんなにはナイショだよ",
+        "cost": "1 Green, 1 any color",
+        "dmg": "100+, +50 vs yellow",
+        "description": "If you used <Beef Bowl> this turn, this Arts gets +60."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "shirogane noel hbp10-027 #jp #gen 3 #alcohol 団長と過ごす甘いひととき : you may archive 1~2 of your holo power: reveal 1 <beef bowl> from your deck for each card archived this way, and add them to your hand. shuffle your deck. みんなにはナイショだよ if you used <beef bowl> this turn, this arts gets +60."
+  },
+  {
+    "cardNumber": "hBP10-028",
+    "name": "Himemori Luna",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Green",
+    "tag": "#JP #Gen 4 #Baby",
+    "collabEffect": "これあげるのらね : If your Oshi holomem is <Himemori Luna>, you may return 1 item with \"PC\" in its card name from your archive to your hand.",
+    "skills": [
+      {
+        "name": "等価交換なのら～",
+        "cost": "1 any color",
+        "dmg": 20,
+        "description": "If you have an item with \"PC\" in its card name in your archive, draw 1 card."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "himemori luna hbp10-028 #jp #gen 4 #baby これあげるのらね : if your oshi holomem is <himemori luna>, you may return 1 item with \"pc\" in its card name from your archive to your hand. 等価交換なのら～ if you have an item with \"pc\" in its card name in your archive, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-029",
+    "name": "Himemori Luna",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "Green",
+    "tag": "#JP #Gen 4 #Baby",
+    "bloomEffect": "姫を守る騎士たち : You may archive 1 <Lu-knights> from your stage: Reveal 1 item with \"PC\" in its card name from your deck, and add it to your hand. Shuffle the deck.",
+    "skills": [
+      {
+        "name": "うむ、くるしゅうないぞ！",
+        "cost": "1 Green, 1 any color",
+        "dmg": 40,
+        "description": "If you have a holomem with fans attached, send the top card of your cheer deck to your holomem."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "himemori luna hbp10-029 #jp #gen 4 #baby 姫を守る騎士たち : you may archive 1 <lu-knights> from your stage: reveal 1 item with \"pc\" in its card name from your deck, and add it to your hand. shuffle the deck. うむ、くるしゅうないぞ！ if you have a holomem with fans attached, send the top card of your cheer deck to your holomem."
+  },
+  {
+    "cardNumber": "hBP10-030",
+    "name": "Himemori Luna",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Green",
+    "colorAdvantage": "Yellow",
+    "tag": "#JP #Gen 4 #Baby",
+    "collabEffect": "ルーナイトに捧ぐ演奏 : If your Oshi holomem is <Himemori Luna>, you may attach 1~2 <Lu-knights> from your archive divided as you choose to your <Himemori Luna>.",
+    "skills": [
+      {
+        "name": "姫は強きパソコンを所望する",
+        "cost": "1 Green, 1 any color",
+        "dmg": "100+, +50 vs yellow",
+        "description": "You may archive 1~2 cards with \"PC\" in the card name from your hand: This Arts gets +50 for each card archived this way."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "himemori luna hbp10-030 #jp #gen 4 #baby ルーナイトに捧ぐ演奏 : if your oshi holomem is <himemori luna>, you may attach 1~2 <lu-knights> from your archive divided as you choose to your <himemori luna>. 姫は強きパソコンを所望する you may archive 1~2 cards with \"pc\" in the card name from your hand: this arts gets +50 for each card archived this way."
+  },
+  {
+    "cardNumber": "hBP10-031",
+    "name": "Cecilia Immergreen",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 150,
+    "color": "Green",
+    "tag": "#EN #Justice #Language",
+    "bloomEffect": "微睡みのトラウム : If your Oshi holomem is <Cecilia Immergreen>, rest this holomem and look at the top 2 cards of your deck. Add 1 card from among them to your hand. Return the remaining cards to the bottom of your deck in any order.",
+    "skills": [
+      {
+        "name": "古き時代より目覚めし者",
+        "cost": "1 Green, 2 any color",
+        "dmg": 90
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "cecilia immergreen hbp10-031 #en #justice #language 微睡みのトラウム : if your oshi holomem is <cecilia immergreen>, rest this holomem and look at the top 2 cards of your deck. add 1 card from among them to your hand. return the remaining cards to the bottom of your deck in any order. 古き時代より目覚めし者 "
+  },
+  {
+    "cardNumber": "hBP10-032",
+    "name": "Rindo Chihaya",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 240,
+    "buzz": true,
+    "color": "Green",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "bloomEffect": "FLOW GLOWとしての本懐 : Choose 1 Debut holomem with #FLOW GLOW that entered your stage this turn. If your holomem with #FLOW GLOW was downed during your opponent's previous turn, you may bloom the chosen holomem using a holomem from your hand.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "みんな、飛ばしていくよ！",
+        "cost": "2 Green",
+        "dmg": 60,
+        "description": "Send the top card of your cheer deck to your holomem with #FLOW GLOW that bloomed this turn."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "rindo chihaya hbp10-032 #dev_is #flow glow flow glowとしての本懐 : choose 1 debut holomem with #flow glow that entered your stage this turn. if your holomem with #flow glow was downed during your opponent's previous turn, you may bloom the chosen holomem using a holomem from your hand. if this holomem is downed, you get life-2 みんな、飛ばしていくよ！ send the top card of your cheer deck to your holomem with #flow glow that bloomed this turn."
+  },
+  {
+    "cardNumber": "hBP10-033",
+    "name": "Aki Rosenthal",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Red",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "giftEffect": "恐竜愛 : [Collab Position Only] During your opponent's turn, if this holomem is downed and your center holomem has a tool with #Dinosaur attached, you take -1 life damage.",
+    "skills": [
+      {
+        "name": "サバイバルの始まり",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-033 #jp #gen 1 #half-elf #alcohol 恐竜愛 : [collab position only] during your opponent's turn, if this holomem is downed and your center holomem has a tool with #dinosaur attached, you take -1 life damage. サバイバルの始まり "
+  },
+  {
+    "cardNumber": "hBP10-034",
+    "name": "Aki Rosenthal",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Red",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "collabEffect": "にもパン : If you went second and it is your first turn, reveal 1 2nd holomem <Aki Rosenthal> and 1 tool from your deck, and add them to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "癒し系ハーフエルフ",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-034 #jp #gen 1 #half-elf #alcohol にもパン : if you went second and it is your first turn, reveal 1 2nd holomem <aki rosenthal> and 1 tool from your deck, and add them to your hand. shuffle your deck. 癒し系ハーフエルフ "
+  },
+  {
+    "cardNumber": "hBP10-035",
+    "name": "Aki Rosenthal",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 180,
+    "color": "Red",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "bloomEffect": "もっと心のくすぐったい部分から仲良くなりたいな : If you have 3 or less holomem on your stage, search 1 Debut holomem with #Gen 1 from your deck, and place it on your stage. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "めげない！しょげない！諦めない！",
+        "cost": "1 Red",
+        "dmg": 40,
+        "description": "Archive 1 card from your hand, and draw 1 card."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-035 #jp #gen 1 #half-elf #alcohol もっと心のくすぐったい部分から仲良くなりたいな : if you have 3 or less holomem on your stage, search 1 debut holomem with #gen 1 from your deck, and place it on your stage. shuffle your deck. めげない！しょげない！諦めない！ archive 1 card from your hand, and draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-036",
+    "name": "Aki Rosenthal",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 150,
+    "color": "Red",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "giftEffect": "熟練のサバイバル術 : [Collab Position Only] If a tool with #Dinosaur is attached to your center holomem, your opponent's holomem's Arts can only target your center holomem.",
+    "skills": [
+      {
+        "name": "頼もしき相棒",
+        "cost": "1 Red, 1 any color",
+        "dmg": 50
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-036 #jp #gen 1 #half-elf #alcohol 熟練のサバイバル術 : [collab position only] if a tool with #dinosaur is attached to your center holomem, your opponent's holomem's arts can only target your center holomem. 頼もしき相棒 "
+  },
+  {
+    "cardNumber": "hBP10-037",
+    "name": "Aki Rosenthal",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 230,
+    "buzz": true,
+    "color": "Red",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "giftEffect": "備えは万全 : [Back Position Only] While you have 3 or more <Aki Rosenthal> on your stage, during your opponent's performance phase, your life cannot be reduced by your opponent's abilities.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "全ロス回避",
+        "cost": "2 Red",
+        "dmg": 50,
+        "description": "Return 1 <Aki Rosenthal> from your archive to your hand."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-037 #jp #gen 1 #half-elf #alcohol 備えは万全 : [back position only] while you have 3 or more <aki rosenthal> on your stage, during your opponent's performance phase, your life cannot be reduced by your opponent's abilities. if this holomem is downed, you get life-2 全ロス回避 return 1 <aki rosenthal> from your archive to your hand."
+  },
+  {
+    "cardNumber": "hBP10-038",
+    "name": "Aki Rosenthal",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Red",
+    "colorAdvantage": "Purple",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "collabEffect": "神加護 : Restore 30 HP to all <Aki Rosenthal> on your stage with a tool with #Dinosaur attached.",
+    "skills": [
+      {
+        "name": "テイムがうまくいきますように",
+        "cost": "1 Red, 1 any color",
+        "dmg": "100+, +50 vs purple",
+        "description": "If you have a holomem with a tool with #Dinosaur attached, this Arts gets +40."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-038 #jp #gen 1 #half-elf #alcohol 神加護 : restore 30 hp to all <aki rosenthal> on your stage with a tool with #dinosaur attached. テイムがうまくいきますように if you have a holomem with a tool with #dinosaur attached, this arts gets +40."
+  },
+  {
+    "cardNumber": "hBP10-039",
+    "name": "Aki Rosenthal",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Red",
+    "colorAdvantage": "Green",
+    "tag": "#JP #Gen 1 #Half-Elf #Alcohol",
+    "giftEffect": "テイムの名手 : This holomem does not take Arts damage from Buzz holomem.",
+    "skills": [
+      {
+        "name": "恐竜ちゃんたち、やっちゃって！",
+        "cost": "2 Red, 1 any color",
+        "dmg": "170, +50 vs green",
+        "description": "[Center Position Only] If <T-Rex> is attached to this holomem, deal 50 special damage to your opponent's center holomem and collab holomem."
+      }
+    ],
+    "batonTouch": 3,
+    "setName": "hBP10",
+    "searchString": "aki rosenthal hbp10-039 #jp #gen 1 #half-elf #alcohol テイムの名手 : this holomem does not take arts damage from buzz holomem. 恐竜ちゃんたち、やっちゃって！ [center position only] if <t-rex> is attached to this holomem, deal 50 special damage to your opponent's center holomem and collab holomem."
+  },
+  {
+    "cardNumber": "hBP10-040",
+    "name": "Sakura Miko",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 180,
+    "color": "Red",
+    "tag": "#JP #Gen 0 #Baby",
+    "skills": [
+      {
+        "name": "これがみことみんなの絆にぇ！",
+        "cost": "1 Red, 1 any color",
+        "dmg": 40,
+        "description": "Reveal any 2 [<Kintoki>, <Maguchi>, <Mikodanye>, or <35P>] from your deck, and add them to your hand. Shuffle your deck."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "sakura miko hbp10-040 #jp #gen 0 #baby これがみことみんなの絆にぇ！ reveal any 2 [<kintoki>, <maguchi>, <mikodanye>, or <35p>] from your deck, and add them to your hand. shuffle your deck."
+  },
+  {
+    "cardNumber": "hBP10-041",
+    "name": "Kaela Kovalskia",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 170,
+    "color": "Red",
+    "tag": "#ID #ID Gen 3",
+    "collabEffect": "holoh3ro集合！ : Look at the top 3 cards of your deck. Reveal 1 holomem with #ID Gen 3 from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.",
+    "skills": [
+      {
+        "name": "Kaela is COOL",
+        "cost": "1 any color",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "kaela kovalskia hbp10-041 #id #id gen 3 holoh3ro集合！ : look at the top 3 cards of your deck. reveal 1 holomem with #id gen 3 from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order. kaela is cool "
+  },
+  {
+    "cardNumber": "hBP10-042",
+    "name": "Mococo Abyssgard",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Red",
+    "colorAdvantage": "Green",
+    "tag": "#EN #Advent #Kemomimi",
+    "bloomEffect": "モココたちはいつも一緒！ : Return 1~2 holomem with the same card name as your Oshi holomem and with #Advent from your archive to your hand.",
+    "skills": [
+      {
+        "name": "シンクロドロー",
+        "cost": "2 any color",
+        "dmg": "120, +50 vs green",
+        "description": "If your center has the same card name as your Oshi holomem, draw 1 card."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "mococo abyssgard hbp10-042 #en #advent #kemomimi モココたちはいつも一緒！ : return 1~2 holomem with the same card name as your oshi holomem and with #advent from your archive to your hand. シンクロドロー if your center has the same card name as your oshi holomem, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-043",
+    "name": "Hyakuto Kyoko",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 110,
+    "color": "Red",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "collabEffect": "考えてるヒマなんてない！ : If you have 2 or more cheers on your stage, draw 1 card.",
+    "skills": [
+      {
+        "name": "ポリス出勤！",
+        "cost": "1 Red",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "hyakuto kyoko hbp10-043 #asobi★mawari-tai! 考えてるヒマなんてない！ : if you have 2 or more cheers on your stage, draw 1 card. ポリス出勤！ "
+  },
+  {
+    "cardNumber": "hBP10-044",
+    "name": "Hyakuto Kyoko",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 180,
+    "color": "Red",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "giftEffect": "休憩もそろそろ終わりかな : [Center Position Only] [1/Turn] When this holomem takes Arts damage, you may send the top card of your cheer deck to your back holomem with #ASOBI★MAWARI-TAI!.",
+    "skills": [
+      {
+        "name": "情熱チャージ完了",
+        "cost": "1 Red, 1 any color",
+        "dmg": 50
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "hyakuto kyoko hbp10-044 #asobi★mawari-tai! 休憩もそろそろ終わりかな : [center position only] [1/turn] when this holomem takes arts damage, you may send the top card of your cheer deck to your back holomem with #asobi★mawari-tai!. 情熱チャージ完了 "
+  },
+  {
+    "cardNumber": "hBP10-045",
+    "name": "Hyakuto Kyoko",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Red",
+    "colorAdvantage": "Purple",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "bloomEffect": "お困りごとは解決あるのみ : If your Oshi holomem is <Hyakuto Kyoko>, you may send 1~2 cheers from your archive to this holomem.",
+    "skills": [
+      {
+        "name": "ほとばしる情熱",
+        "cost": "2 Red, 2 any color",
+        "dmg": "150, +50 vs purple",
+        "description": "Draw cards until your hand has the same number of cards as the number of cheers on your stage."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "hyakuto kyoko hbp10-045 #asobi★mawari-tai! お困りごとは解決あるのみ : if your oshi holomem is <hyakuto kyoko>, you may send 1~2 cheers from your archive to this holomem. ほとばしる情熱 draw cards until your hand has the same number of cards as the number of cheers on your stage."
+  },
+  {
+    "cardNumber": "hBP10-046",
+    "name": "Juufuutei Raden",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "skills": [
+      {
+        "name": "仲良くやろうじゃありませんか",
+        "cost": "1 Blue",
+        "dmg": 20,
+        "description": "You may archive 1 of your holo Power: Search 2 Debut holomem with #ReGLOSS from your deck, and place them on your stage. Shuffle your deck."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-046 #dev_is #regloss #alcohol 仲良くやろうじゃありませんか you may archive 1 of your holo power: search 2 debut holomem with #regloss from your deck, and place them on your stage. shuffle your deck."
+  },
+  {
+    "cardNumber": "hBP10-047",
+    "name": "Juufuutei Raden",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "collabEffect": "さて、お立ち会い : Look at your holo Power, reveal 1 support card with #Culture from among them, and add it to your hand. Shuffle your holo Power. If you went second and it is your first turn, draw 1 card.",
+    "skills": [
+      {
+        "name": "解説開始",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-047 #dev_is #regloss #alcohol さて、お立ち会い : look at your holo power, reveal 1 support card with #culture from among them, and add it to your hand. shuffle your holo power. if you went second and it is your first turn, draw 1 card. 解説開始 "
+  },
+  {
+    "cardNumber": "hBP10-048",
+    "name": "Juufuutei Raden",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "collabEffect": "小粋なおすそわけ : You may archive 1 of your holo Power: Send the top card of your cheer deck to your holomem with #ReGLOSS.",
+    "skills": [
+      {
+        "name": "風流な返礼",
+        "cost": "1 Blue",
+        "dmg": 30,
+        "description": "You may send 1 cheer from your archive to your holomem with #ReGLOSS."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-048 #dev_is #regloss #alcohol 小粋なおすそわけ : you may archive 1 of your holo power: send the top card of your cheer deck to your holomem with #regloss. 風流な返礼 you may send 1 cheer from your archive to your holomem with #regloss."
+  },
+  {
+    "cardNumber": "hBP10-049",
+    "name": "Juufuutei Raden",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "giftEffect": "伝統の申し子 : If you have 3 or more support cards with #Culture in your archive, this holomem gets +30 HP.",
+    "skills": [
+      {
+        "name": "革新の体現者",
+        "cost": "1 Blue, 1 any color",
+        "dmg": 40,
+        "description": "If you have 3 or more support cards with #Culture in your archive, deal 30 special damage to 1 of your opponent's holomem."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-049 #dev_is #regloss #alcohol 伝統の申し子 : if you have 3 or more support cards with #culture in your archive, this holomem gets +30 hp. 革新の体現者 if you have 3 or more support cards with #culture in your archive, deal 30 special damage to 1 of your opponent's holomem."
+  },
+  {
+    "cardNumber": "hBP10-050",
+    "name": "Juufuutei Raden",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 130,
+    "color": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "bloomEffect": "湧き出る知識 : If you have 5 or more holo Power, draw 2 cards from your deck and put 1 card from your hand as holo Power. You may only use Bloom Effect \"Knowledge Springing Forth\" once per turn.",
+    "skills": [
+      {
+        "name": "まだまだ語り足りません",
+        "cost": "1 Blue",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-050 #dev_is #regloss #alcohol 湧き出る知識 : if you have 5 or more holo power, draw 2 cards from your deck and put 1 card from your hand as holo power. you may only use bloom effect \"knowledge springing forth\" once per turn. まだまだ語り足りません "
+  },
+  {
+    "cardNumber": "hBP10-051",
+    "name": "Juufuutei Raden",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Blue",
+    "colorAdvantage": "White",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "collabEffect": "いい質問ですねぇ : Reveal 1 support card with #Culture from your deck, and add it to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "これを言うためにホロライブに入った！",
+        "cost": "1 Blue, 1 any color",
+        "dmg": "60+, +50 vs white",
+        "description": "You may archive 1~2 of your holo Power: This Arts gets +50 for each holo Power archived this way."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-051 #dev_is #regloss #alcohol いい質問ですねぇ : reveal 1 support card with #culture from your deck, and add it to your hand. shuffle your deck. これを言うためにホロライブに入った！ you may archive 1~2 of your holo power: this arts gets +50 for each holo power archived this way."
+  },
+  {
+    "cardNumber": "hBP10-052",
+    "name": "Juufuutei Raden",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 220,
+    "color": "Blue",
+    "colorAdvantage": "Red",
+    "tag": "#DEV_IS #ReGLOSS #Alcohol",
+    "giftEffect": "風情に誘われて : During your turn, when this holomem is placed in your archive from your holo Power, add this holomem to your hand.",
+    "skills": [
+      {
+        "name": "マジ雅じゃんそれ～！",
+        "cost": "2 Blue, 2 any color",
+        "dmg": "120, +50 vs red",
+        "description": "If your Oshi holomem is <Juufuutei Raden>, you may archive 3 of your holo Power: If you have 5 or more support cards with #Culture in your archive, deal 100 special damage to 2 of your opponent's holomem other than Debut."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "juufuutei raden hbp10-052 #dev_is #regloss #alcohol 風情に誘われて : during your turn, when this holomem is placed in your archive from your holo power, add this holomem to your hand. マジ雅じゃんそれ～！ if your oshi holomem is <juufuutei raden>, you may archive 3 of your holo power: if you have 5 or more support cards with #culture in your archive, deal 100 special damage to 2 of your opponent's holomem other than debut."
+  },
+  {
+    "cardNumber": "hBP10-053",
+    "name": "Tokoyami Towa",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Blue",
+    "tag": "#JP #Gen 4 #Singing #Shooter",
+    "collabEffect": "一緒に歌おう！ : Choose 1 2nd holomem with #Singing on your stage. During this turn, the chosen holomem gets Arts+20.",
+    "skills": [
+      {
+        "name": "高め合う歌い手",
+        "cost": "1 any color",
+        "dmg": 20,
+        "description": "If this is the third Arts you have used this turn, reveal 1 2nd holomem <Tokoyami Towa> from your deck, and add it to your hand. Shuffle your deck."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "tokoyami towa hbp10-053 #jp #gen 4 #singing #shooter 一緒に歌おう！ : choose 1 2nd holomem with #singing on your stage. during this turn, the chosen holomem gets arts+20. 高め合う歌い手 if this is the third arts you have used this turn, reveal 1 2nd holomem <tokoyami towa> from your deck, and add it to your hand. shuffle your deck."
+  },
+  {
+    "cardNumber": "hBP10-054",
+    "name": "Shiori Novella",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Blue",
+    "tag": "#EN #Advent",
+    "bloomEffect": "魅力的な収集物 : You may archive 2 support cards from your hand: Reveal 1 <Shiori Novella> from your deck, and add it to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "コレクションの対価",
+        "cost": "2 Blue",
+        "dmg": "40+",
+        "description": "If you have 4 or more support cards in your archive, this Arts gets +40."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "shiori novella hbp10-054 #en #advent 魅力的な収集物 : you may archive 2 support cards from your hand: reveal 1 <shiori novella> from your deck, and add it to your hand. shuffle your deck. コレクションの対価 if you have 4 or more support cards in your archive, this arts gets +40."
+  },
+  {
+    "cardNumber": "hBP10-055",
+    "name": "Fuwawa Abyssgard",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Blue",
+    "colorAdvantage": "Red",
+    "tag": "#EN #Advent #Kemomimi",
+    "bloomEffect": "フワワたちはいつも仲良し！ : You may send 1~2 cheers from your archive to 1 of your holomem with the same card name as your Oshi holomem and with #Advent.",
+    "skills": [
+      {
+        "name": "シンクロアタック",
+        "cost": "2 any color",
+        "dmg": "100, +50 vs red",
+        "description": "If your center has the same card name as your Oshi holomem, deal 30 special damage to 1 of your opponent's holomem."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "fuwawa abyssgard hbp10-055 #en #advent #kemomimi フワワたちはいつも仲良し！ : you may send 1~2 cheers from your archive to 1 of your holomem with the same card name as your oshi holomem and with #advent. シンクロアタック if your center has the same card name as your oshi holomem, deal 30 special damage to 1 of your opponent's holomem."
+  },
+  {
+    "cardNumber": "hBP10-056",
+    "name": "Mizumiya Su",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "Blue",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "bloomEffect": "8の段言ってみて : If your opponent's center holomem requires 3 or more colorless for its baton pass, deal 20 special damage to 1 of your opponent's holomem. You may only use Bloom Effect \"Try Saying the 8 Times Table\" once per turn.",
+    "skills": [
+      {
+        "name": "8×5＝45",
+        "cost": "1 Blue",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "mizumiya su hbp10-056 #dev_is #flow glow 8の段言ってみて : if your opponent's center holomem requires 3 or more colorless for its baton pass, deal 20 special damage to 1 of your opponent's holomem. you may only use bloom effect \"try saying the 8 times table\" once per turn. 8×5＝45 "
+  },
+  {
+    "cardNumber": "hBP10-057",
+    "name": "Mizumiya Su",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 240,
+    "buzz": true,
+    "color": "Blue",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "giftEffect": "重き愛を背負え！ : [Center Position Only] While your opponent's center holomem requires 3 or more colorless for its baton pass, your opponent's center holomem requires +1 colorless for its Arts.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "SNSに載せるからみんな集合！",
+        "cost": "2 Blue",
+        "dmg": 40,
+        "description": "Look at the top 3 cards of your deck. Reveal 1 holomem with #FLOW GLOW from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "mizumiya su hbp10-057 #dev_is #flow glow 重き愛を背負え！ : [center position only] while your opponent's center holomem requires 3 or more colorless for its baton pass, your opponent's center holomem requires +1 colorless for its arts. if this holomem is downed, you get life-2 snsに載せるからみんな集合！ look at the top 3 cards of your deck. reveal 1 holomem with #flow glow from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order."
+  },
+  {
+    "cardNumber": "hBP10-058",
+    "name": "Mizumiya Su",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Blue",
+    "colorAdvantage": "Red",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "collabEffect": "もちうまい : Choose 1 of your opponent's back holomem whose HP is reduced by 100 or more. Swap the chosen holomem with your opponent's center holomem.",
+    "skills": [
+      {
+        "name": "ぴゃーーーーーーーー",
+        "cost": "1 Blue",
+        "dmg": "50, +50 vs red",
+        "description": "Attach 1 <Aura> from your archive to this holomem. If your opponent's center holomem requires 5 or more colorless for its baton pass, draw 1 card."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "mizumiya su hbp10-058 #dev_is #flow glow もちうまい : choose 1 of your opponent's back holomem whose hp is reduced by 100 or more. swap the chosen holomem with your opponent's center holomem. ぴゃーーーーーーーー attach 1 <aura> from your archive to this holomem. if your opponent's center holomem requires 5 or more colorless for its baton pass, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-059",
+    "name": "Ichijou Ririka",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Purple",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "skills": [
+      {
+        "name": "元ヤン（グガール）",
+        "cost": "1 Purple",
+        "dmg": 20
+      },
+      {
+        "name": "誰がおばさんじゃ！",
+        "cost": "1 Purple, 2 any color",
+        "dmg": 60
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-059 #dev_is #regloss #cooking #language 元ヤン（グガール）  誰がおばさんじゃ！ "
+  },
+  {
+    "cardNumber": "hBP10-060",
+    "name": "Ichijou Ririka",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Purple",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "collabEffect": "しごできっぽいでしょ？ : If you went second and it is your first turn, reveal 1 1st holomem <Ichijou Ririka> and 1 <Struggle Meal> from your deck, and add them to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "社長業、絶好調！",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-060 #dev_is #regloss #cooking #language しごできっぽいでしょ？ : if you went second and it is your first turn, reveal 1 1st holomem <ichijou ririka> and 1 <struggle meal> from your deck, and add them to your hand. shuffle your deck. 社長業、絶好調！ "
+  },
+  {
+    "cardNumber": "hBP10-061",
+    "name": "Ichijou Ririka",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 180,
+    "color": "Purple",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "skills": [
+      {
+        "name": "弱音はここに置いていく",
+        "cost": "1 Purple",
+        "dmg": 30,
+        "description": "Draw 1 card, and archive 1 card from your hand."
+      },
+      {
+        "name": "リスクをバネに",
+        "cost": "1 Purple, 1 any color",
+        "dmg": "50+",
+        "description": "This Arts gets +10 for each life reduced from your initial life."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-061 #dev_is #regloss #cooking #language 弱音はここに置いていく draw 1 card, and archive 1 card from your hand. リスクをバネに this arts gets +10 for each life reduced from your initial life."
+  },
+  {
+    "cardNumber": "hBP10-062",
+    "name": "Ichijou Ririka",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 150,
+    "color": "Purple",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "bloomEffect": "リラックスプレジデント : Reveal 1 <You'll Eat What Ririka Cooked, Right?> from your deck, and add it to your hand. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "てこやふ",
+        "cost": "1 Purple, 1 any color",
+        "dmg": "50+",
+        "description": "This Arts gets +10 for each <Struggle Meal> in your archive."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-062 #dev_is #regloss #cooking #language リラックスプレジデント : reveal 1 <you'll eat what ririka cooked, right?> from your deck, and add it to your hand. shuffle your deck. てこやふ this arts gets +10 for each <struggle meal> in your archive."
+  },
+  {
+    "cardNumber": "hBP10-063",
+    "name": "Ichijou Ririka",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Purple",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "collabEffect": "社長からの招集 : Look at the top 3 cards of your deck. Reveal 1 holomem with #ReGLOSS from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.",
+    "skills": [
+      {
+        "name": "いいこと思いついた！！",
+        "cost": "1 Purple",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-063 #dev_is #regloss #cooking #language 社長からの招集 : look at the top 3 cards of your deck. reveal 1 holomem with #regloss from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order. いいこと思いついた！！ "
+  },
+  {
+    "cardNumber": "hBP10-064",
+    "name": "Ichijou Ririka",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Purple",
+    "colorAdvantage": "Green",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "giftEffect": "料理系VTuber？ : If this holomem is downed, you may return 1 <Struggle Meal> from your archive to your hand.",
+    "skills": [
+      {
+        "name": "限界の先へ",
+        "cost": "1 Purple, 2 any color",
+        "dmg": "100+, +50 vs green",
+        "description": "This Arts gets +20 for each <Struggle Meal> in your archive."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-064 #dev_is #regloss #cooking #language 料理系vtuber？ : if this holomem is downed, you may return 1 <struggle meal> from your archive to your hand. 限界の先へ this arts gets +20 for each <struggle meal> in your archive."
+  },
+  {
+    "cardNumber": "hBP10-065",
+    "name": "Ichijou Ririka",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "Purple",
+    "colorAdvantage": "Yellow",
+    "tag": "#DEV_IS #ReGLOSS #Cooking #Language",
+    "bloomEffect": "酔っぱらいわかめ : [Center Position Only] If your life has been reduced from your initial life by 4 or more, return 1 cheer from your opponent's center holomem to the bottom of the cheer deck. If returned, send the top card of your cheer deck to this holomem.",
+    "skills": [
+      {
+        "name": "ろんとうにすみせまんでした。",
+        "cost": "2 Purple, 1 any color",
+        "dmg": "120+, +50 vs yellow",
+        "description": "If your life has been reduced from your initial life by 4 or more, this Arts gets +60. If your life has been reduced from your initial life by 6 or more, this Arts gets +100 instead."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ichijou ririka hbp10-065 #dev_is #regloss #cooking #language 酔っぱらいわかめ : [center position only] if your life has been reduced from your initial life by 4 or more, return 1 cheer from your opponent's center holomem to the bottom of the cheer deck. if returned, send the top card of your cheer deck to this holomem. ろんとうにすみせまんでした。 if your life has been reduced from your initial life by 4 or more, this arts gets +60. if your life has been reduced from your initial life by 6 or more, this arts gets +100 instead."
+  },
+  {
+    "cardNumber": "hBP10-066",
+    "name": "Takane Lui",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Purple",
+    "colorAdvantage": "Yellow",
+    "tag": "#JP #holoX #Bird #Alcohol",
+    "giftEffect": "交渉成立 : If your Oshi holomem is <Takane Lui>, and your holomem was downed during your opponent's previous turn, during your main phase, you may ignore bloom level and bloom your Debut holomem using this holomem from your hand.",
+    "skills": [
+      {
+        "name": "ﾊｯﾊｰ↑",
+        "cost": "1 Purple",
+        "dmg": "70+, +50 vs yellow",
+        "description": "[Center Position Only] If this holomem bloomed this turn, this Arts gets +70."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "takane lui hbp10-066 #jp #holox #bird #alcohol 交渉成立 : if your oshi holomem is <takane lui>, and your holomem was downed during your opponent's previous turn, during your main phase, you may ignore bloom level and bloom your debut holomem using this holomem from your hand. ﾊｯﾊｰ↑ [center position only] if this holomem bloomed this turn, this arts gets +70."
+  },
+  {
+    "cardNumber": "hBP10-067",
+    "name": "Ninomae Ina'nis",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "Purple",
+    "colorAdvantage": "Green",
+    "tag": "#EN #Myth #Painting #Sea",
+    "giftEffect": "「変な本」の加護 : While all holomem on your opponent's stage have a different color to their Oshi holomem, you may also target your opponent's back 2nd holomem with this holomem's Arts.",
+    "skills": [
+      {
+        "name": "縦横無尽な触手",
+        "cost": "2 Purple, 2 any color",
+        "dmg": "150, +50 vs green",
+        "description": "If all holomem on your opponent's stage have a different color to their Oshi holomem, deal 50 special damage to 1 of your opponent's holomem."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "ninomae ina'nis hbp10-067 #en #myth #painting #sea 「変な本」の加護 : while all holomem on your opponent's stage have a different color to their oshi holomem, you may also target your opponent's back 2nd holomem with this holomem's arts. 縦横無尽な触手 if all holomem on your opponent's stage have a different color to their oshi holomem, deal 50 special damage to 1 of your opponent's holomem."
+  },
+  {
+    "cardNumber": "hBP10-068",
+    "name": "Kikirara Vivi",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 240,
+    "buzz": true,
+    "color": "Purple",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "bloomEffect": "お金取るで？ : You may return 1 holomem with #FLOW GLOW from your archive to your hand. If you returned a card this way, your opponent draws 1 card. You may only use Bloom Effect \"Would You Accept Money?\" once per turn.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "やーらし！",
+        "cost": "2 Purple",
+        "dmg": "70+",
+        "description": "If your opponent's hand has 7 or more cards, this Arts gets +50."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "kikirara vivi hbp10-068 #dev_is #flow glow お金取るで？ : you may return 1 holomem with #flow glow from your archive to your hand. if you returned a card this way, your opponent draws 1 card. you may only use bloom effect \"would you accept money?\" once per turn. if this holomem is downed, you get life-2 やーらし！ if your opponent's hand has 7 or more cards, this arts gets +50."
+  },
+  {
+    "cardNumber": "hBP10-069",
+    "name": "Achichi Mela",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Purple",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "giftEffect": "「アソビ」心 : [1/Turn] When this holomem takes Arts damage, draw 1 card.",
+    "skills": [
+      {
+        "name": "お面の少女",
+        "cost": "1 Purple",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "achichi mela hbp10-069 #asobi★mawari-tai! 「アソビ」心 : [1/turn] when this holomem takes arts damage, draw 1 card. お面の少女 "
+  },
+  {
+    "cardNumber": "hBP10-070",
+    "name": "Achichi Mela",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 160,
+    "color": "Purple",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "bloomEffect": "火消しの心意気 : You may search 1~3 holomem with Gift from your deck, and archive them. Shuffle your deck.",
+    "skills": [
+      {
+        "name": "見回りタイム",
+        "cost": "1 Purple",
+        "dmg": 30,
+        "description": "If you have 4 or more holomem with Gift in your archive, draw 1 card."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "achichi mela hbp10-070 #asobi★mawari-tai! 火消しの心意気 : you may search 1~3 holomem with gift from your deck, and archive them. shuffle your deck. 見回りタイム if you have 4 or more holomem with gift in your archive, draw 1 card."
+  },
+  {
+    "cardNumber": "hBP10-071",
+    "name": "Achichi Mela",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 210,
+    "color": "Purple",
+    "colorAdvantage": "Green",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "giftEffect": "タダでは転ばない : If this holomem is downed, you may return 1 <Achichi Mela> from your archive to your hand.",
+    "skills": [
+      {
+        "name": "わしは負けんのじゃー！",
+        "cost": "1 Purple, 2 any color",
+        "dmg": "150, +50 vs green",
+        "description": "You may return 20 holomem with Gift from your archive to your deck and shuffle your deck: Your opponent gets life -1."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "achichi mela hbp10-071 #asobi★mawari-tai! タダでは転ばない : if this holomem is downed, you may return 1 <achichi mela> from your archive to your hand. わしは負けんのじゃー！ you may return 20 holomem with gift from your archive to your deck and shuffle your deck: your opponent gets life -1."
+  },
+  {
+    "cardNumber": "hBP10-072",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Yellow",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "extraEffect": "You may include any number of this holomem in the deck",
+    "skills": [
+      {
+        "name": "郵便屋兼運び屋",
+        "cost": "1 Yellow",
+        "dmg": "20+",
+        "description": "If the number of cheers on your stage is less than your opponent's, this Arts gets +20."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-072 #asobi★mawari-tai! you may include any number of this holomem in the deck 郵便屋兼運び屋 if the number of cheers on your stage is less than your opponent's, this arts gets +20."
+  },
+  {
+    "cardNumber": "hBP10-073",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "U",
+    "bloomLevel": "Debut",
+    "hp": 130,
+    "color": "Yellow",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "collabEffect": "荷物のお届け : If you went second and it is your first turn, reveal 2 <Suzuna Tsuzuri> from your deck, and add them to your hand. Shuffle your deck. Additionally, send the top card of your opponent's cheer deck to their holomem.",
+    "skills": [
+      {
+        "name": "一緒に笑顔もお届け",
+        "cost": "1 any color",
+        "dmg": 20
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-073 #asobi★mawari-tai! 荷物のお届け : if you went second and it is your first turn, reveal 2 <suzuna tsuzuri> from your deck, and add them to your hand. shuffle your deck. additionally, send the top card of your opponent's cheer deck to their holomem. 一緒に笑顔もお届け "
+  },
+  {
+    "cardNumber": "hBP10-074",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "C",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Yellow",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "collabEffect": "渡す手紙はどこだっけ？ : Draw 1 card. If the number of cheers on your stage is less than your opponent's, draw 2 cards instead, and return 1 card from your hand to the bottom of your deck.",
+    "skills": [
+      {
+        "name": "読まずにたべちゃった！",
+        "cost": "1 Yellow",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-074 #asobi★mawari-tai! 渡す手紙はどこだっけ？ : draw 1 card. if the number of cheers on your stage is less than your opponent's, draw 2 cards instead, and return 1 card from your hand to the bottom of your deck. 読まずにたべちゃった！ "
+  },
+  {
+    "cardNumber": "hBP10-075",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 130,
+    "color": "Yellow",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "bloomEffect": "どんどん届けちゃいますよ？ : You may send the top card of your opponent's cheer deck to their holomem: Deal 30 special damage to the holomem which received cheer from this ability. You may only use Bloom Effect \"I'll Deliver It Quick, OK?\" once per turn.",
+    "skills": [
+      {
+        "name": "お届け先（ターゲット）はあなた",
+        "cost": "1 Yellow, 1 any color",
+        "dmg": "40+",
+        "description": "If there are 5 or more cheers on your opponent's stage, this Arts gets +30."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-075 #asobi★mawari-tai! どんどん届けちゃいますよ？ : you may send the top card of your opponent's cheer deck to their holomem: deal 30 special damage to the holomem which received cheer from this ability. you may only use bloom effect \"i'll deliver it quick, ok?\" once per turn. お届け先（ターゲット）はあなた if there are 5 or more cheers on your opponent's stage, this arts gets +30."
+  },
+  {
+    "cardNumber": "hBP10-076",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 250,
+    "buzz": true,
+    "color": "Yellow",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "giftEffect": "ヤギの郵便屋さん : At the end of your opponent's performance phase, if the number of cheers on your stage is less than your opponent's, send 1 cheer from your archive to this holomem.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "お届け物は丁寧にっ…！？",
+        "cost": "1 Yellow, 1 any color",
+        "dmg": 50,
+        "description": "Look at the top 4 cards of your deck. Reveal 1 <Suzuna Tsuzuri> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-076 #asobi★mawari-tai! ヤギの郵便屋さん : at the end of your opponent's performance phase, if the number of cheers on your stage is less than your opponent's, send 1 cheer from your archive to this holomem. if this holomem is downed, you get life-2 お届け物は丁寧にっ…！？ look at the top 4 cards of your deck. reveal 1 <suzuna tsuzuri> from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order."
+  },
+  {
+    "cardNumber": "hBP10-077",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "U",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Yellow",
+    "colorAdvantage": "White",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "collabEffect": "最高のアソビを求めて : Send 1~3 cheers from your opponent's archive to 1 of their holomem.",
+    "skills": [
+      {
+        "name": "よしよししてあげます",
+        "cost": "1 Yellow",
+        "dmg": "60+, +50 vs white",
+        "description": "If the number of cheers on your stage is less than your opponent's, choose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+30."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-077 #asobi★mawari-tai! 最高のアソビを求めて : send 1~3 cheers from your opponent's archive to 1 of their holomem. よしよししてあげます if the number of cheers on your stage is less than your opponent's, choose 1 holomem on your stage. during this turn, the chosen holomem gets arts+30."
+  },
+  {
+    "cardNumber": "hBP10-078",
+    "name": "Suzuna Tsuzuri",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 200,
+    "color": "Yellow",
+    "colorAdvantage": "Blue",
+    "tag": "#ASOBI★MAWARI-TAI!",
+    "giftEffect": "暗躍する運び屋 : [Center Position Only] During your opponent's turn, if the number of cheers on your stage is less than your opponent's, this holomem takes -20 Arts damage.",
+    "skills": [
+      {
+        "name": "「よしよし」担当",
+        "cost": "2 Yellow",
+        "dmg": "110+, +50 vs blue",
+        "description": "If there are 5 or more cheers on your opponent's stage, this Arts gets +50. If there are 7 or more cheers on your opponent's stage, this Arts gets +80 instead."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri hbp10-078 #asobi★mawari-tai! 暗躍する運び屋 : [center position only] during your opponent's turn, if the number of cheers on your stage is less than your opponent's, this holomem takes -20 arts damage. 「よしよし」担当 if there are 5 or more cheers on your opponent's stage, this arts gets +50. if there are 7 or more cheers on your opponent's stage, this arts gets +80 instead."
+  },
+  {
+    "cardNumber": "hBP10-079",
+    "name": "Yukihana Lamy",
+    "rarity": "U",
+    "bloomLevel": "1st",
+    "hp": 170,
+    "color": "Yellow",
+    "tag": "#JP #Gen 5 #Half-Elf #Alcohol",
+    "giftEffect": "酒は百薬の長 : [Collab Position Only] [1/Turn] During your turn, when your support card with #Lamy's Alcohol is placed in your archive, draw 1 card.",
+    "skills": [
+      {
+        "name": "酔えば酔うほど強くなる",
+        "cost": "1 Yellow",
+        "dmg": "10+",
+        "description": "If you have 5 or more support cards with #Lamy's Alcohol in your archive, this Arts gets +50."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "yukihana lamy hbp10-079 #jp #gen 5 #half-elf #alcohol 酒は百薬の長 : [collab position only] [1/turn] during your turn, when your support card with #lamy's alcohol is placed in your archive, draw 1 card. 酔えば酔うほど強くなる if you have 5 or more support cards with #lamy's alcohol in your archive, this arts gets +50."
+  },
+  {
+    "cardNumber": "hBP10-080",
+    "name": "Gigi Murin",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Yellow",
+    "colorAdvantage": "Blue",
+    "tag": "#EN #Justice",
+    "giftEffect": "パズルゴッド : [1/Turn] You may archive 1 holomem stacked to your <Gigi Murin>: Set 1 of your <Gigi Murin> to active.",
+    "skills": [
+      {
+        "name": "グレムリンイリュージョン",
+        "cost": "1 Yellow",
+        "dmg": "50, +50 vs blue",
+        "description": "If there are no holomem stacked to this holomem, deal 30 special damage to your opponent's collab holomem or 1 of your opponent's back holomem."
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "gigi murin hbp10-080 #en #justice パズルゴッド : [1/turn] you may archive 1 holomem stacked to your <gigi murin>: set 1 of your <gigi murin> to active. グレムリンイリュージョン if there are no holomem stacked to this holomem, deal 30 special damage to your opponent's collab holomem or 1 of your opponent's back holomem."
+  },
+  {
+    "cardNumber": "hBP10-081",
+    "name": "Otonose Kanade",
+    "rarity": "R",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Yellow",
+    "colorAdvantage": "Blue",
+    "tag": "#DEV_IS #ReGLOSS #Singing",
+    "giftEffect": "ﾎﾎｯ : [Collab Position Only] If this holomem downs your opponent's holomem and your Oshi holomem is <Otonose Kanade>, move this holomem to the back position.",
+    "skills": [
+      {
+        "name": "おまえら、見たか！",
+        "cost": "3 Yellow",
+        "dmg": "100+, +50 vs blue",
+        "description": "If the number of cheers on your stage is more than your opponent's, this Arts gets +50."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "otonose kanade hbp10-081 #dev_is #regloss #singing ﾎﾎｯ : [collab position only] if this holomem downs your opponent's holomem and your oshi holomem is <otonose kanade>, move this holomem to the back position. おまえら、見たか！ if the number of cheers on your stage is more than your opponent's, this arts gets +50."
+  },
+  {
+    "cardNumber": "hBP10-082",
+    "name": "Koganei Niko",
+    "rarity": "C",
+    "bloomLevel": "Debut",
+    "hp": 120,
+    "color": "Yellow",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "collabEffect": "虎と繋がりたい : If your Oshi holomem is <Koganei Niko>, you may archive the top card of your cheer deck: Draw 1 card.",
+    "skills": [
+      {
+        "name": "虎のいる生活",
+        "cost": "1 any color",
+        "dmg": 30
+      }
+    ],
+    "batonTouch": 1,
+    "setName": "hBP10",
+    "searchString": "koganei niko hbp10-082 #dev_is #flow glow 虎と繋がりたい : if your oshi holomem is <koganei niko>, you may archive the top card of your cheer deck: draw 1 card. 虎のいる生活 "
+  },
+  {
+    "cardNumber": "hBP10-083",
+    "name": "Koganei Niko",
+    "rarity": "R",
+    "bloomLevel": "1st",
+    "hp": 250,
+    "buzz": true,
+    "color": "Yellow",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "bloomEffect": "仲間たちに笑顔を : You may choose 1~2 cheers on your stage, and reattach them divided as you choose to your other holomem with #FLOW GLOW.",
+    "extraEffect": "If this holomem is downed, you get life-2",
+    "skills": [
+      {
+        "name": "笑いに捧げた人生",
+        "cost": "2 Yellow",
+        "dmg": 50,
+        "description": "You may archive 2 cheers from this holomem: Draw 2 cards."
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "koganei niko hbp10-083 #dev_is #flow glow 仲間たちに笑顔を : you may choose 1~2 cheers on your stage, and reattach them divided as you choose to your other holomem with #flow glow. if this holomem is downed, you get life-2 笑いに捧げた人生 you may archive 2 cheers from this holomem: draw 2 cards."
+  },
+  {
+    "cardNumber": "hBP10-084",
+    "name": "Koganei Niko",
+    "rarity": "RR",
+    "bloomLevel": "2nd",
+    "hp": 190,
+    "color": "Yellow",
+    "colorAdvantage": "Blue",
+    "tag": "#DEV_IS #FLOW GLOW",
+    "giftEffect": "自分を虎だと思ってる成人女性 : During your performance phase, each of your center <Koganei Niko>'s yellow cheers is regarded as 2 cheers.",
+    "skills": [
+      {
+        "name": "研ぎ澄まされるセンス",
+        "cost": "3 Yellow",
+        "dmg": "140, +50 vs blue"
+      }
+    ],
+    "batonTouch": 2,
+    "setName": "hBP10",
+    "searchString": "koganei niko hbp10-084 #dev_is #flow glow 自分を虎だと思ってる成人女性 : during your performance phase, each of your center <koganei niko>'s yellow cheers is regarded as 2 cheers. 研ぎ澄まされるセンス "
+  },
+  {
+    "cardNumber": "hBP10-085",
+    "name": "Battle PC",
+    "type": "Support (Item)",
+    "rarity": "C",
+    "ability": "Roll a die once. If it is 1, reveal 1 1st holomem from your deck, and add it to your hand. If it is not 1, reveal 1 Debut holomem with Extra from your deck, and add it to your hand. Shuffle your deck.",
+    "setName": "hBP10",
+    "searchString": "battle pc hbp10-085 roll a die once. if it is 1, reveal 1 1st holomem from your deck, and add it to your hand. if it is not 1, reveal 1 debut holomem with extra from your deck, and add it to your hand. shuffle your deck."
+  },
+  {
+    "cardNumber": "hBP10-086",
+    "name": "Ayunda Mode",
+    "type": "Support (Event)",
+    "rarity": "U",
+    "ability": "This card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nChoose 1 of the following abilities to use.\n■Choose 1 card other than cheer from your opponent's archive. Return the chosen card to the bottom of your opponent's deck.\n■Your opponent archives 1 tool from their stage.\n\nYou may only use <Ayunda Mode> once per turn.",
+    "setName": "hBP10",
+    "searchString": "ayunda mode hbp10-086 this card can only be used if your oshi holomem is <ayunda risu>.\n\nchoose 1 of the following abilities to use.\n■choose 1 card other than cheer from your opponent's archive. return the chosen card to the bottom of your opponent's deck.\n■your opponent archives 1 tool from their stage.\n\nyou may only use <ayunda mode> once per turn."
+  },
+  {
+    "cardNumber": "hBP10-087",
+    "name": "I Couldn't Say",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nChoose 1~2 fans in your archive and send them to your holomem. If you have 3 or more fans on your stage, deal 50 special damage to your opponent's center holomem.",
+    "setName": "hBP10",
+    "searchString": "i couldn't say hbp10-087 : only one can be used per turn.\n\nchoose 1~2 fans in your archive and send them to your holomem. if you have 3 or more fans on your stage, deal 50 special damage to your opponent's center holomem."
+  },
+  {
+    "cardNumber": "hBP10-088",
+    "name": "The Recipient (Target) Is... You, Right?",
+    "type": "Support (Event)",
+    "rarity": "U",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if all holomem on your stage are holomem with #ASOBI★MAWARI-TAI!.\n\nDraw 2 cards. If the number of cheers on your stage is less than your opponent's, deal 20 special damage to 1 of your opponent's holomem.",
+    "setName": "hBP10",
+    "searchString": "the recipient (target) is... you, right? hbp10-088 : only one can be used per turn.\n\nthis card can only be used if all holomem on your stage are holomem with #asobi★mawari-tai!.\n\ndraw 2 cards. if the number of cheers on your stage is less than your opponent's, deal 20 special damage to 1 of your opponent's holomem."
+  },
+  {
+    "cardNumber": "hBP10-089",
+    "name": "Perfect Attendance Award",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nChoose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+20. If you have [Debut, 1st, and 2nd] holomem with the same card name on your stage, draw 2 cards.",
+    "setName": "hBP10",
+    "searchString": "perfect attendance award hbp10-089 : only one can be used per turn.\n\nchoose 1 holomem on your stage. during this turn, the chosen holomem gets arts+20. if you have [debut, 1st, and 2nd] holomem with the same card name on your stage, draw 2 cards."
+  },
+  {
+    "cardNumber": "hBP10-090",
+    "name": "Fox Clan Secret Meeting",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn\n\nDraw 2 cards. Look at the top 5 cards of your deck. Reveal 1 mascot and 1 fan from among them, and add them to your hand. Return the remaining cards to the bottom of your deck in any order.",
+    "setName": "hBP10",
+    "searchString": "fox clan secret meeting hbp10-090 : only one can be used per turn\n\ndraw 2 cards. look at the top 5 cards of your deck. reveal 1 mascot and 1 fan from among them, and add them to your hand. return the remaining cards to the bottom of your deck in any order."
+  },
+  {
+    "cardNumber": "hBP10-091",
+    "name": "Monday-chan",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Otonose Kanade>.\n\nDuring this turn, all <Otonose Kanade> on your stage get Arts+20. Choose 1~3 cheer from your archive and send them divided as you choose to your <Otonose Kanade>. Draw 1 card for each holomem that was sent cheer in this way.",
+    "setName": "hBP10",
+    "searchString": "monday-chan hbp10-091 : only one can be used per turn.\n\nthis card can only be used if your oshi holomem is <otonose kanade>.\n\nduring this turn, all <otonose kanade> on your stage get arts+20. choose 1~3 cheer from your archive and send them divided as you choose to your <otonose kanade>. draw 1 card for each holomem that was sent cheer in this way."
+  },
+  {
+    "cardNumber": "hBP10-092",
+    "name": "Shishiro Cup",
+    "type": "Support (Event)",
+    "rarity": "U",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Shishiro Botan>.\n\nDuring this turn, all <Shishiro Botan> on your stage get Arts+20.\nDuring this turn, when your <Shishiro Botan> downs your opponent's center holomem with Arts damage, your opponent chooses 1 of their back holomem. Swap the chosen holomem with your opponent's center holomem.",
+    "setName": "hBP10",
+    "searchString": "shishiro cup hbp10-092 : only one can be used per turn.\n\nthis card can only be used if your oshi holomem is <shishiro botan>.\n\nduring this turn, all <shishiro botan> on your stage get arts+20.\nduring this turn, when your <shishiro botan> downs your opponent's center holomem with arts damage, your opponent chooses 1 of their back holomem. swap the chosen holomem with your opponent's center holomem."
+  },
+  {
+    "cardNumber": "hBP10-093",
+    "name": "Juufuutei Raden's Museum Tour",
+    "type": "Support (Event)",
+    "rarity": "U",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Juufuutei Raden>.\n\nDraw 2 cards, and put 1 card from your hand as holo Power. If you have 3 or more support cards with #Culture in your archive, send the top card of your cheer deck to 1 of your holomem with #ReGLOSS.",
+    "setName": "hBP10",
+    "searchString": "juufuutei raden's museum tour hbp10-093 : only one can be used per turn.\n\nthis card can only be used if your oshi holomem is <juufuutei raden>.\n\ndraw 2 cards, and put 1 card from your hand as holo power. if you have 3 or more support cards with #culture in your archive, send the top card of your cheer deck to 1 of your holomem with #regloss."
+  },
+  {
+    "cardNumber": "hBP10-094",
+    "name": "Juufuutei Raden's Art Museum Tour",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "ability": "This card can only be used if your Oshi holomem is <Juufuutei Raden>.\n\nPut the top card of your deck as holo Power.\nYou may only use <Juufuutei Raden's Art Museum Tour> once per turn.",
+    "setName": "hBP10",
+    "searchString": "juufuutei raden's art museum tour hbp10-094 this card can only be used if your oshi holomem is <juufuutei raden>.\n\nput the top card of your deck as holo power.\nyou may only use <juufuutei raden's art museum tour> once per turn."
+  },
+  {
+    "cardNumber": "hBP10-095",
+    "name": "Chicken Warming Station",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your holomem was downed during your opponent's previous turn.\n\nChoose your center holomem. At the beginning of your opponent's next performance phase, if you have a collab holomem, rest the chosen holomem and move it to your back position. That holomem does not become active during your next reset phase.",
+    "setName": "hBP10",
+    "searchString": "chicken warming station hbp10-095 : only one can be used per turn.\n\nthis card can only be used if your holomem was downed during your opponent's previous turn.\n\nchoose your center holomem. at the beginning of your opponent's next performance phase, if you have a collab holomem, rest the chosen holomem and move it to your back position. that holomem does not become active during your next reset phase."
+  },
+  {
+    "cardNumber": "hBP10-096",
+    "name": "Piggy Bank Theft ASMR",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nDraw 4 cards. At the beginning of your next performance phase, archive 2 cards from your hand.",
+    "setName": "hBP10",
+    "searchString": "piggy bank theft asmr hbp10-096 : only one can be used per turn.\n\nthis card can only be used if your oshi holomem is <ayunda risu>.\n\ndraw 4 cards. at the beginning of your next performance phase, archive 2 cards from your hand."
+  },
+  {
+    "cardNumber": "hBP10-097",
+    "name": "You'll Eat What Ririka Cooked, Right?",
+    "type": "Support (Event)",
+    "rarity": "U",
+    "ability": "Choose 1 <Ichijou Ririka> on your stage. During this turn, the chosen holomem gets Arts+10. If you have 3 or more <Struggle Meal> in your archive, send 1 cheer from your archive to your <Ichijou Ririka>.\nYou may only use <You'll Eat What Ririka Cooked, Right?> once per turn.",
+    "setName": "hBP10",
+    "searchString": "you'll eat what ririka cooked, right? hbp10-097 choose 1 <ichijou ririka> on your stage. during this turn, the chosen holomem gets arts+10. if you have 3 or more <struggle meal> in your archive, send 1 cheer from your archive to your <ichijou ririka>.\nyou may only use <you'll eat what ririka cooked, right?> once per turn."
+  },
+  {
+    "cardNumber": "hBP10-098",
+    "name": "Ririka's Kitchen",
+    "type": "Support (Event)",
+    "rarity": "C",
+    "limited": true,
+    "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ichijou Ririka> and your life has been reduced from your initial life by 7 or more.\n\nYour opponent archives the top 2 cards of their holo Power. Put the top 2 cards of your deck as holo Power.",
+    "setName": "hBP10",
+    "searchString": "ririka's kitchen hbp10-098 : only one can be used per turn.\n\nthis card can only be used if your oshi holomem is <ichijou ririka> and your life has been reduced from your initial life by 7 or more.\n\nyour opponent archives the top 2 cards of their holo power. put the top 2 cards of your deck as holo power."
+  },
+  {
+    "cardNumber": "hBP10-099",
+    "name": "Shishiro Botan's Arcade Controller",
+    "type": "Support (Tool)",
+    "rarity": "C",
+    "ability": "The <Shishiro Botan> this tool is attached to gets Arts+20.\n\nDuring your opponent's turn, if the holomem this tool is attached to is downed, you may archive 1 card from your hand: Return this tool to your hand.\n\nOnly 1 tool can be attached to each of your holomem.",
+    "setName": "hBP10",
+    "searchString": "shishiro botan's arcade controller hbp10-099 the <shishiro botan> this tool is attached to gets arts+20.\n\nduring your opponent's turn, if the holomem this tool is attached to is downed, you may archive 1 card from your hand: return this tool to your hand.\n\nonly 1 tool can be attached to each of your holomem."
+  },
+  {
+    "cardNumber": "hBP10-100",
+    "name": "T-Rex",
+    "type": "Support (Tool)",
+    "rarity": "C",
+    "ability": "◆Additional ability if attached to a 2nd holomem <Aki Rosenthal>\n■This holomem gets +300 HP.\n■This holomem can only use Arts if you have a collab holomem.\n■If this holomem is downed, you get life-2.\n\nOnly 1 tool can be attached to each of your holomem.",
+    "setName": "hBP10",
+    "searchString": "t-rex hbp10-100 ◆additional ability if attached to a 2nd holomem <aki rosenthal>\n■this holomem gets +300 hp.\n■this holomem can only use arts if you have a collab holomem.\n■if this holomem is downed, you get life-2.\n\nonly 1 tool can be attached to each of your holomem."
+  },
+  {
+    "cardNumber": "hBP10-101",
+    "name": "Pteranodon",
+    "type": "Support (Tool)",
+    "rarity": "U",
+    "ability": "◆Additional ability if attached to <Aki Rosenthal>\n■When this holomem collabs, look at the top 4 cards of your deck. Reveal 1 <Aki Rosenthal> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.\n■If this holomem is downed, return the <Pteranodon> attached to this holomem to the bottom of your deck.\n\nOnly 1 tool can be attached to each of your holomem.",
+    "setName": "hBP10",
+    "searchString": "pteranodon hbp10-101 ◆additional ability if attached to <aki rosenthal>\n■when this holomem collabs, look at the top 4 cards of your deck. reveal 1 <aki rosenthal> from among them, and add it to your hand. return the remaining cards to the bottom of your deck in any order.\n■if this holomem is downed, return the <pteranodon> attached to this holomem to the bottom of your deck.\n\nonly 1 tool can be attached to each of your holomem."
+  },
+  {
+    "cardNumber": "hBP10-102",
+    "name": "Suzuna Tsuzuri's Rifle",
+    "type": "Support (Tool)",
+    "rarity": "C",
+    "ability": "The <Suzuna Tsuzuri> this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to a 1st or greater holomem <Suzuna Tsuzuri>\n■When this holomem used Arts, deal 20 special damage to 1 of your opponent's holomem with 3 or more cheers attached.\n\nOnly 1 tool can be attached to each of your holomem.",
+    "setName": "hBP10",
+    "searchString": "suzuna tsuzuri's rifle hbp10-102 the <suzuna tsuzuri> this tool is attached to gets arts+10.\n\n◆additional ability if attached to a 1st or greater holomem <suzuna tsuzuri>\n■when this holomem used arts, deal 20 special damage to 1 of your opponent's holomem with 3 or more cheers attached.\n\nonly 1 tool can be attached to each of your holomem."
+  },
+  {
     "cardNumber": "hEB01-001",
     "name": "Tokino Sora",
     "rarity": "OSR",
