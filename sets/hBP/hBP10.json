@@ -10,7 +10,8 @@
             "name": "ダウンボーナス",
             "power": 3,
             "description": "[1/Turn] Usable when your fourth Arts in 1 turn is used by <Shishiro Botan> and downs your opponent's holomem: If your life is 2 or more, draw 3 cards. If your life is 1, your opponent gets life-1."
-        }
+        },
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-002",
@@ -23,7 +24,9 @@
             "name": "天真爛漫なリス",
             "power": 5,
             "description": "[1/Turn] Send all [green, blue, and yellow] cheers from your archive to your center holomem. If you have 10 or more cheers on your stage, during this turn, all of your <Ayunda Risu> get Arts+50."
-        }
+        },
+        "hasSigned": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-003",
@@ -40,7 +43,9 @@
             "name": "原始の洗礼",
             "power": 3,
             "description": "[1/Game] If your center is a 2nd holomem <Aki Rosenthal>, deal 100 special damage to both players' [center holomem and collab holomem] which do not have a tool with #Dinosaur attached. However, a player's life does not reduce even if downed."
-        }
+        },
+        "hasSigned": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-004",
@@ -53,7 +58,9 @@
             "name": "今日はこれだけ覚えて帰ってください",
             "power": 3,
             "description": "[1/Turn] If you have a collab holomem with #ReGLOSS, add 1 card archived from holo Power for this ability to your hand."
-        }
+        },
+        "hasSigned": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-005",
@@ -66,7 +73,9 @@
             "name": "莉々華のスペシャリテ",
             "power": 2,
             "description": "[1/Turn] Draw 3 cards. If you have not used <Struggle Meal> this turn, archive 2 cards from your hand."
-        }
+        },
+        "hasSigned": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-006",
@@ -83,7 +92,8 @@
             "name": "お届けの報酬",
             "power": 2,
             "description": "[1/Game] Choose 1 holomem on your opponent's stage. Deal 30 special damage to the chosen holomem for each cheer attached to it."
-        }
+        },
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-007",
@@ -101,7 +111,8 @@
                 "description": "[Center Position Only] [1/Turn] After using this Arts, you may use this Arts once more."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-008",
@@ -139,7 +150,8 @@
                 "description": "If this is the third Arts you have used this turn, this Arts gets +30."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-010",
@@ -158,7 +170,8 @@
                 "description": "When this Arts deals damage, if your holomem was downed during your opponent's previous turn, rest the target holomem and move it to the back position. That holomem does not become active during your opponent's next reset phase."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-011",
@@ -177,7 +190,8 @@
                 "description": "[1/Turn] After using this Arts, you may use this Arts once more."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-012",
@@ -197,7 +211,8 @@
                 "description": "[1/Turn] After using this Arts, you may use this Arts once more."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-013",
@@ -222,7 +237,9 @@
                 "description": "If this is the third Arts you have used this turn, this Arts gets +50. If this is the fourth Arts you have used this turn, this Arts gets +70 instead, and put the top card of your deck as holo Power."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-014",
@@ -242,7 +259,8 @@
                 "description": "If your stage has 4 or more <Oozora Subaru>, this Arts gets +70."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-015",
@@ -260,7 +278,8 @@
                 "dmg": 20
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-016",
@@ -281,7 +300,8 @@
                 "description": "Look at the top 4 cards of your deck. Reveal 1 <Usada Pekora> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-017",
@@ -301,7 +321,9 @@
                 "description": "Roll a die 3 times. If the total number rolled is 15 or more, draw cards until your hand has 7 cards."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-018",
@@ -321,7 +343,8 @@
                 "description": "You may choose 2 [mascot or fan] cards in your archive, and attach them divided as you choose to your <IRyS>."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-019",
@@ -341,7 +364,8 @@
                 "description": "If your opponent's holomem is downed by this Arts, and the dealt damage was 300 or more, put the top 4 cards of your deck as holo Power."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-020",
@@ -360,7 +384,8 @@
                 "description": "If a green cheer is attached to this holomem, draw 1 card."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-021",
@@ -397,7 +422,8 @@
                 "description": "If a blue cheer is attached to this holomem, this Arts gets +20. If a yellow cheer is attached to this holomem, draw 1 card."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-023",
@@ -417,7 +443,8 @@
                 "description": "Send the top card of your cheer deck to your Buzz holomem with #ID Gen 1. If this holomem has green, blue, and yellow cheers attached, and a total of 10 or more cheers attached, this Arts gets +200."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-024",
@@ -435,7 +462,8 @@
                 "dmg": 50
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-025",
@@ -455,7 +483,8 @@
                 "description": "If this holomem has green, blue, and yellow cheers attached, draw 2 cards."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-026",
@@ -475,7 +504,9 @@
                 "description": "[Center Position Only] Archive all of this holomem's cheers. Draw 2 cards, and put the top 2 cards of your deck as holo Power. Send 2 cheers from your archive to 1 of your holomem with #ID Gen 1."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-027",
@@ -495,7 +526,8 @@
                 "description": "If you used <Beef Bowl> this turn, this Arts gets +60."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-028",
@@ -514,7 +546,8 @@
                 "description": "If you have an item with \"PC\" in its card name in your archive, draw 1 card."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-029",
@@ -533,7 +566,8 @@
                 "description": "If you have a holomem with fans attached, send the top card of your cheer deck to your holomem."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-030",
@@ -553,7 +587,9 @@
                 "description": "You may archive 1~2 cards with \"PC\" in the card name from your hand: This Arts gets +50 for each card archived this way."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-031",
@@ -571,7 +607,8 @@
                 "dmg": 90
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-032",
@@ -592,7 +629,8 @@
                 "description": "Send the top card of your cheer deck to your holomem with #FLOW GLOW that bloomed this turn."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-033",
@@ -610,7 +648,8 @@
                 "dmg": 20
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-034",
@@ -647,7 +686,8 @@
                 "description": "Archive 1 card from your hand, and draw 1 card."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-036",
@@ -665,7 +705,8 @@
                 "dmg": 50
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-037",
@@ -686,7 +727,8 @@
                 "description": "Return 1 <Aki Rosenthal> from your archive to your hand."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-038",
@@ -706,7 +748,8 @@
                 "description": "If you have a holomem with a tool with #Dinosaur attached, this Arts gets +40."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-039",
@@ -726,7 +769,9 @@
                 "description": "[Center Position Only] If <T-Rex> is attached to this holomem, deal 50 special damage to your opponent's center holomem and collab holomem."
             }
         ],
-        "batonTouch": 3
+        "batonTouch": 3,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-040",
@@ -744,7 +789,8 @@
                 "description": "Reveal any 2 [<Kintoki>, <Maguchi>, <Mikodanye>, or <35P>] from your deck, and add them to your hand. Shuffle your deck."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-041",
@@ -762,7 +808,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-042",
@@ -782,7 +829,8 @@
                 "description": "If your center has the same card name as your Oshi holomem, draw 1 card."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-043",
@@ -800,7 +848,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-044",
@@ -818,7 +867,8 @@
                 "dmg": 50
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-045",
@@ -838,7 +888,9 @@
                 "description": "Draw cards until your hand has the same number of cards as the number of cheers on your stage."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-046",
@@ -856,7 +908,8 @@
                 "description": "You may archive 1 of your holo Power: Search 2 Debut holomem with #ReGLOSS from your deck, and place them on your stage. Shuffle your deck."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-047",
@@ -893,7 +946,8 @@
                 "description": "You may send 1 cheer from your archive to your holomem with #ReGLOSS."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-049",
@@ -912,7 +966,8 @@
                 "description": "If you have 3 or more support cards with #Culture in your archive, deal 30 special damage to 1 of your opponent's holomem."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-050",
@@ -930,7 +985,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-051",
@@ -950,7 +1006,8 @@
                 "description": "You may archive 1~2 of your holo Power: This Arts gets +50 for each holo Power archived this way."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-052",
@@ -970,7 +1027,9 @@
                 "description": "If your Oshi holomem is <Juufuutei Raden>, you may archive 3 of your holo Power: If you have 5 or more support cards with #Culture in your archive, deal 100 special damage to 2 of your opponent's holomem other than Debut."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-053",
@@ -989,7 +1048,8 @@
                 "description": "If this is the third Arts you have used this turn, reveal 1 2nd holomem <Tokoyami Towa> from your deck, and add it to your hand. Shuffle your deck."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-054",
@@ -1008,7 +1068,8 @@
                 "description": "If you have 4 or more support cards in your archive, this Arts gets +40."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-055",
@@ -1028,7 +1089,8 @@
                 "description": "If your center has the same card name as your Oshi holomem, deal 30 special damage to 1 of your opponent's holomem."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-056",
@@ -1046,7 +1108,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-057",
@@ -1067,7 +1130,8 @@
                 "description": "Look at the top 3 cards of your deck. Reveal 1 holomem with #FLOW GLOW from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-058",
@@ -1087,7 +1151,9 @@
                 "description": "Attach 1 <Aura> from your archive to this holomem. If your opponent's center holomem requires 5 or more colorless for its baton pass, draw 1 card."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-059",
@@ -1109,7 +1175,8 @@
                 "dmg": 60
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-060",
@@ -1151,7 +1218,8 @@
                 "description": "This Arts gets +10 for each life reduced from your initial life."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-062",
@@ -1170,7 +1238,8 @@
                 "description": "This Arts gets +10 for each <Struggle Meal> in your archive."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-063",
@@ -1188,7 +1257,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-064",
@@ -1208,7 +1278,8 @@
                 "description": "This Arts gets +20 for each <Struggle Meal> in your archive."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-065",
@@ -1228,7 +1299,9 @@
                 "description": "If your life has been reduced from your initial life by 4 or more, this Arts gets +60. If your life has been reduced from your initial life by 6 or more, this Arts gets +100 instead."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-066",
@@ -1248,7 +1321,8 @@
                 "description": "[Center Position Only] If this holomem bloomed this turn, this Arts gets +70."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-067",
@@ -1268,7 +1342,8 @@
                 "description": "If all holomem on your opponent's stage have a different color to their Oshi holomem, deal 50 special damage to 1 of your opponent's holomem."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-068",
@@ -1289,7 +1364,8 @@
                 "description": "If your opponent's hand has 7 or more cards, this Arts gets +50."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-069",
@@ -1307,7 +1383,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-070",
@@ -1326,7 +1403,8 @@
                 "description": "If you have 4 or more holomem with Gift in your archive, draw 1 card."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-071",
@@ -1346,7 +1424,9 @@
                 "description": "You may return 20 holomem with Gift from your archive to your deck and shuffle your deck: Your opponent gets life -1."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-072",
@@ -1365,7 +1445,8 @@
                 "description": "If the number of cheers on your stage is less than your opponent's, this Arts gets +20."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-073",
@@ -1401,7 +1482,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-075",
@@ -1420,7 +1502,8 @@
                 "description": "If there are 5 or more cheers on your opponent's stage, this Arts gets +30."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-076",
@@ -1441,7 +1524,8 @@
                 "description": "Look at the top 4 cards of your deck. Reveal 1 <Suzuna Tsuzuri> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-077",
@@ -1461,7 +1545,8 @@
                 "description": "If the number of cheers on your stage is less than your opponent's, choose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+30."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-078",
@@ -1481,7 +1566,9 @@
                 "description": "If there are 5 or more cheers on your opponent's stage, this Arts gets +50. If there are 7 or more cheers on your opponent's stage, this Arts gets +80 instead."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-079",
@@ -1500,7 +1587,8 @@
                 "description": "If you have 5 or more support cards with #Lamy's Alcohol in your archive, this Arts gets +50."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-080",
@@ -1520,7 +1608,8 @@
                 "description": "If there are no holomem stacked to this holomem, deal 30 special damage to your opponent's collab holomem or 1 of your opponent's back holomem."
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-081",
@@ -1540,7 +1629,8 @@
                 "description": "If the number of cheers on your stage is more than your opponent's, this Arts gets +50."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-082",
@@ -1558,7 +1648,8 @@
                 "dmg": 30
             }
         ],
-        "batonTouch": 1
+        "batonTouch": 1,
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-083",
@@ -1579,7 +1670,8 @@
                 "description": "You may archive 2 cheers from this holomem: Draw 2 cards."
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true
     },
     {
         "cardNumber": "hBP10-084",
@@ -1598,21 +1690,25 @@
                 "dmg": "140, +50 vs blue"
             }
         ],
-        "batonTouch": 2
+        "batonTouch": 2,
+        "hasFullArt": true,
+        "hasAlternativeArt": true
     },
     {
         "cardNumber": "hBP10-085",
         "name": "Battle PC",
         "type": "Support (Item)",
         "rarity": "C",
-        "ability": "Roll a die once. If it is 1, reveal 1 1st holomem from your deck, and add it to your hand. If it is not 1, reveal 1 Debut holomem with Extra from your deck, and add it to your hand. Shuffle your deck."
+        "ability": "Roll a die once. If it is 1, reveal 1 1st holomem from your deck, and add it to your hand. If it is not 1, reveal 1 Debut holomem with Extra from your deck, and add it to your hand. Shuffle your deck.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-086",
         "name": "Ayunda Mode",
         "type": "Support (Event)",
         "rarity": "U",
-        "ability": "This card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nChoose 1 of the following abilities to use.\n■Choose 1 card other than cheer from your opponent's archive. Return the chosen card to the bottom of your opponent's deck.\n■Your opponent archives 1 tool from their stage.\n\nYou may only use <Ayunda Mode> once per turn."
+        "ability": "This card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nChoose 1 of the following abilities to use.\n■Choose 1 card other than cheer from your opponent's archive. Return the chosen card to the bottom of your opponent's deck.\n■Your opponent archives 1 tool from their stage.\n\nYou may only use <Ayunda Mode> once per turn.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-087",
@@ -1620,7 +1716,8 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nChoose 1~2 fans in your archive and send them to your holomem. If you have 3 or more fans on your stage, deal 50 special damage to your opponent's center holomem."
+        "ability": ": Only one can be used per turn.\n\nChoose 1~2 fans in your archive and send them to your holomem. If you have 3 or more fans on your stage, deal 50 special damage to your opponent's center holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-088",
@@ -1628,7 +1725,8 @@
         "type": "Support (Event)",
         "rarity": "U",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if all holomem on your stage are holomem with #ASOBI★MAWARI-TAI!.\n\nDraw 2 cards. If the number of cheers on your stage is less than your opponent's, deal 20 special damage to 1 of your opponent's holomem."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if all holomem on your stage are holomem with #ASOBI★MAWARI-TAI!.\n\nDraw 2 cards. If the number of cheers on your stage is less than your opponent's, deal 20 special damage to 1 of your opponent's holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-089",
@@ -1636,7 +1734,8 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nChoose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+20. If you have [Debut, 1st, and 2nd] holomem with the same card name on your stage, draw 2 cards."
+        "ability": ": Only one can be used per turn.\n\nChoose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+20. If you have [Debut, 1st, and 2nd] holomem with the same card name on your stage, draw 2 cards.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-090",
@@ -1652,7 +1751,8 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Otonose Kanade>.\n\nDuring this turn, all <Otonose Kanade> on your stage get Arts+20. Choose 1~3 cheer from your archive and send them divided as you choose to your <Otonose Kanade>. Draw 1 card for each holomem that was sent cheer in this way."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Otonose Kanade>.\n\nDuring this turn, all <Otonose Kanade> on your stage get Arts+20. Choose 1~3 cheer from your archive and send them divided as you choose to your <Otonose Kanade>. Draw 1 card for each holomem that was sent cheer in this way.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-092",
@@ -1660,7 +1760,8 @@
         "type": "Support (Event)",
         "rarity": "U",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Shishiro Botan>.\n\nDuring this turn, all <Shishiro Botan> on your stage get Arts+20.\nDuring this turn, when your <Shishiro Botan> downs your opponent's center holomem with Arts damage, your opponent chooses 1 of their back holomem. Swap the chosen holomem with your opponent's center holomem."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Shishiro Botan>.\n\nDuring this turn, all <Shishiro Botan> on your stage get Arts+20.\nDuring this turn, when your <Shishiro Botan> downs your opponent's center holomem with Arts damage, your opponent chooses 1 of their back holomem. Swap the chosen holomem with your opponent's center holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-093",
@@ -1675,7 +1776,8 @@
         "name": "Juufuutei Raden's Art Museum Tour",
         "type": "Support (Event)",
         "rarity": "C",
-        "ability": "This card can only be used if your Oshi holomem is <Juufuutei Raden>.\n\nPut the top card of your deck as holo Power.\nYou may only use <Juufuutei Raden's Art Museum Tour> once per turn."
+        "ability": "This card can only be used if your Oshi holomem is <Juufuutei Raden>.\n\nPut the top card of your deck as holo Power.\nYou may only use <Juufuutei Raden's Art Museum Tour> once per turn.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-095",
@@ -1683,7 +1785,8 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your holomem was downed during your opponent's previous turn.\n\nChoose your center holomem. At the beginning of your opponent's next performance phase, if you have a collab holomem, rest the chosen holomem and move it to your back position. That holomem does not become active during your next reset phase."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your holomem was downed during your opponent's previous turn.\n\nChoose your center holomem. At the beginning of your opponent's next performance phase, if you have a collab holomem, rest the chosen holomem and move it to your back position. That holomem does not become active during your next reset phase.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-096",
@@ -1691,14 +1794,16 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nDraw 4 cards. At the beginning of your next performance phase, archive 2 cards from your hand."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nDraw 4 cards. At the beginning of your next performance phase, archive 2 cards from your hand.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-097",
         "name": "You'll Eat What Ririka Cooked, Right?",
         "type": "Support (Event)",
         "rarity": "U",
-        "ability": "Choose 1 <Ichijou Ririka> on your stage. During this turn, the chosen holomem gets Arts+10. If you have 3 or more <Struggle Meal> in your archive, send 1 cheer from your archive to your <Ichijou Ririka>.\nYou may only use <You'll Eat What Ririka Cooked, Right?> once per turn."
+        "ability": "Choose 1 <Ichijou Ririka> on your stage. During this turn, the chosen holomem gets Arts+10. If you have 3 or more <Struggle Meal> in your archive, send 1 cheer from your archive to your <Ichijou Ririka>.\nYou may only use <You'll Eat What Ririka Cooked, Right?> once per turn.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-098",
@@ -1706,34 +1811,39 @@
         "type": "Support (Event)",
         "rarity": "C",
         "limited": true,
-        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ichijou Ririka> and your life has been reduced from your initial life by 7 or more.\n\nYour opponent archives the top 2 cards of their holo Power. Put the top 2 cards of your deck as holo Power."
+        "ability": ": Only one can be used per turn.\n\nThis card can only be used if your Oshi holomem is <Ichijou Ririka> and your life has been reduced from your initial life by 7 or more.\n\nYour opponent archives the top 2 cards of their holo Power. Put the top 2 cards of your deck as holo Power.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-099",
         "name": "Shishiro Botan's Arcade Controller",
         "type": "Support (Tool)",
         "rarity": "C",
-        "ability": "The <Shishiro Botan> this tool is attached to gets Arts+20.\n\nDuring your opponent's turn, if the holomem this tool is attached to is downed, you may archive 1 card from your hand: Return this tool to your hand.\n\nOnly 1 tool can be attached to each of your holomem."
+        "ability": "The <Shishiro Botan> this tool is attached to gets Arts+20.\n\nDuring your opponent's turn, if the holomem this tool is attached to is downed, you may archive 1 card from your hand: Return this tool to your hand.\n\nOnly 1 tool can be attached to each of your holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-100",
         "name": "T-Rex",
         "type": "Support (Tool)",
         "rarity": "C",
-        "ability": "◆Additional ability if attached to a 2nd holomem <Aki Rosenthal>\n■This holomem gets +300 HP.\n■This holomem can only use Arts if you have a collab holomem.\n■If this holomem is downed, you get life-2.\n\nOnly 1 tool can be attached to each of your holomem."
+        "ability": "◆Additional ability if attached to a 2nd holomem <Aki Rosenthal>\n■This holomem gets +300 HP.\n■This holomem can only use Arts if you have a collab holomem.\n■If this holomem is downed, you get life-2.\n\nOnly 1 tool can be attached to each of your holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-101",
         "name": "Pteranodon",
         "type": "Support (Tool)",
         "rarity": "U",
-        "ability": "◆Additional ability if attached to <Aki Rosenthal>\n■When this holomem collabs, look at the top 4 cards of your deck. Reveal 1 <Aki Rosenthal> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.\n■If this holomem is downed, return the <Pteranodon> attached to this holomem to the bottom of your deck.\n\nOnly 1 tool can be attached to each of your holomem."
+        "ability": "◆Additional ability if attached to <Aki Rosenthal>\n■When this holomem collabs, look at the top 4 cards of your deck. Reveal 1 <Aki Rosenthal> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.\n■If this holomem is downed, return the <Pteranodon> attached to this holomem to the bottom of your deck.\n\nOnly 1 tool can be attached to each of your holomem.",
+        "hasFoils": true
     },
     {
         "cardNumber": "hBP10-102",
         "name": "Suzuna Tsuzuri's Rifle",
         "type": "Support (Tool)",
         "rarity": "C",
-        "ability": "The <Suzuna Tsuzuri> this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to a 1st or greater holomem <Suzuna Tsuzuri>\n■When this holomem used Arts, deal 20 special damage to 1 of your opponent's holomem with 3 or more cheers attached.\n\nOnly 1 tool can be attached to each of your holomem."
+        "ability": "The <Suzuna Tsuzuri> this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to a 1st or greater holomem <Suzuna Tsuzuri>\n■When this holomem used Arts, deal 20 special damage to 1 of your opponent's holomem with 3 or more cheers attached.\n\nOnly 1 tool can be attached to each of your holomem.",
+        "hasFoils": true
     }
 ]
